@@ -1,0 +1,38 @@
+# ─────────────────────────────────────────────────────────────
+#  Einstellungen für den Aktien-Screener
+#  Alles hier kannst du ändern, ohne Code anzufassen.
+#  Zahl ändern → speichern (Commit) → beim nächsten Lauf gilt sie.
+# ─────────────────────────────────────────────────────────────
+
+maerkte:
+  usa:
+    name: "USA (S&P 500 + Nasdaq 100)"
+    aktiv: true
+    benchmark: "^GSPC"        # Vergleichsindex für die Marktampel
+    waehrung: "USD"
+    min_umsatz_mio: 20        # Ø Handelsumsatz pro Tag in Mio. (letzte 20 Tage)
+  deutschland:
+    name: "Deutschland (DAX + MDAX)"
+    aktiv: true
+    benchmark: "^GDAXI"
+    waehrung: "EUR"
+    min_umsatz_mio: 2
+
+filter:
+  min_anstieg_3_monate: 15    # mindestens +15 % in 3 Monaten
+  min_anstieg_1_monat: 0      # im letzten Monat nicht gefallen
+  max_abstand_52w_hoch: 15    # höchstens 15 % unter dem 52-Wochen-Hoch
+  min_gleichmaessigkeit: 0.6  # 0 bis 1: wie gleichmäßig der Anstieg ist (1 = perfekte Linie)
+  max_tagessprung: 15         # kein einzelner Tag mit mehr als +15 % (Nachrichten-Sprung)
+  min_tagesschwankung: 0.8    # übliche Tagesschwankung mind. 0,8 % (sortiert "eingefrorene" Kurse aus)
+  trend_tage: 90              # Zeitraum in Handelstagen, über den der Trend gemessen wird
+
+risiko:
+  stop_atr_faktor: 2.5        # Stop-Vorschlag = Kurs minus 2,5 × übliche Tagesschwankung (ATR)
+
+ausgabe:
+  top_n: 15                   # so viele Kandidaten pro Markt in der Liste
+
+# Zusätzliche Aktien, die immer mitgeprüft werden sollen (Yahoo-Finance-Kürzel).
+# Beispiel:  eigene_ticker: ["RHM.DE", "PLTR"]
+eigene_ticker: []

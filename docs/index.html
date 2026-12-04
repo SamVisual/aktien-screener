@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aktien-Screener</title>
+<style>
+  :root {
+    --bg: #f6f5f1; --karte: #ffffff; --text: #1b1d1a; --leise: #6a6f67; --linie: #e3e1d9;
+    --akzent: #1f6f4a; --akzent-hell: #e4f1ea; --plus: #1f7a4d; --minus: #b3402e;
+    --gelb: #b98900; --rot: #b3402e; --radius: 14px;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #121412; --karte: #1b1e1b; --text: #eceee9; --leise: #9aa097; --linie: #2c302b;
+      --akzent: #6fcf9c; --akzent-hell: #1d2f25; --plus: #6fcf9c; --minus: #f08a76;
+      --gelb: #e4b93b; --rot: #f08a76;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+    font: 16px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 860px; margin: 0 auto; padding: 20px 16px 56px; }
+  h1 { font-size: 1.5rem; margin: 0 0 2px; letter-spacing: -0.01em; }
+  .stand { color: var(--leise); font-size: 0.9rem; margin: 0 0 16px; }
+  .hinweis { font-size: 0.85rem; color: var(--leise); border-left: 3px solid var(--linie);
+    padding: 2px 0 2px 12px; margin: 0 0 20px; }
+  .karte { background: var(--karte); border: 1px solid var(--linie); border-radius: var(--radius);
+    padding: 14px 16px; margin-bottom: 12px; }
+  .rechner { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .rechner h2, .rechner p { grid-column: 1 / -1; margin: 0; }
+  .rechner h2 { font-size: 1rem; }
+  .rechner p { font-size: 0.85rem; color: var(--leise); }
+  label { font-size: 0.8rem; color: var(--leise); display: block; }
+  input, select { width: 100%; margin-top: 4px; padding: 10px 12px; font: inherit; color: var(--text);
+    background: var(--bg); border: 1px solid var(--linie); border-radius: 10px; }
+  input:focus-visible, select:focus-visible, button:focus-visible, a:focus-visible {
+    outline: 2px solid var(--akzent); outline-offset: 2px; }
+  .leiste { display: flex; gap: 8px; flex-wrap: wrap; align-items: end; margin: 20px 0 12px; }
+  .tabs { display: flex; gap: 6px; flex: 1 1 260px; }
+  .tabs button { flex: 1; padding: 10px 12px; font: inherit; font-weight: 600; cursor: pointer;
+    color: var(--leise); background: transparent; border: 1px solid var(--linie); border-radius: 10px; }
+  .tabs button[aria-selected="true"] { color: var(--akzent); background: var(--akzent-hell);
+    border-color: var(--akzent); }
+  .sortierung { flex: 0 1 200px; }
+  .ampel { display: flex; gap: 12px; align-items: flex-start; }
+  .punkt { width: 14px; height: 14px; border-radius: 50%; margin-top: 5px; flex: none; }
+  .gruen { background: var(--plus); } .gelb { background: var(--gelb); } .rot { background: var(--rot); }
+  .ampel strong { display: block; }
+  .ampel span, .zaehler { font-size: 0.85rem; color: var(--leise); }
+  .zaehler { margin: 0 2px 12px; }
+  .kopf { display: flex; gap: 12px; align-items: baseline; }
+  .rang { font-variant-numeric: tabular-nums; color: var(--leise); font-weight: 600; min-width: 1.6em; }
+  .titel { flex: 1; min-width: 0; }
+  .titel a { color: var(--text); font-weight: 700; font-size: 1.1rem; text-decoration: none;
+    border-bottom: 1px solid var(--linie); }
+  .titel small { display: block; color: var(--leise); overflow: hidden; text-overflow: ellipsis;
+    white-space: nowrap; }
+  .neu { font-size: 0.7rem; font-weight: 700; color: var(--akzent); background: var(--akzent-hell);
+    border-radius: 6px; padding: 2px 6px; margin-left: 6px; vertical-align: middle; }
+  .kurs { font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  dl { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px 12px; margin: 14px 0 0; }
+  @media (max-width: 520px) { dl { grid-template-columns: repeat(2, 1fr); } }
+  dt { font-size: 0.75rem; color: var(--leise); }
+  dd { margin: 0; font-weight: 600; font-variant-numeric: tabular-nums; }
+  .plus { color: var(--plus); } .minus { color: var(--minus); }
+  .groesse { margin: 14px 0 0; padding-top: 12px; border-top: 1px solid var(--linie); font-size: 0.9rem; }
+  .leer { text-align: center; color: var(--leise); padding: 28px 16px; }
+  details { margin-top: 20px; font-size: 0.9rem; color: var(--leise); }
+  details li { margin: 4px 0; }
+  summary { cursor: pointer; color: var(--text); font-weight: 600; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Aktien-Screener</h1>
+  <p class="stand" id="stand">Lade Daten …</p>
+  <p class="hinweis">Diese Liste zeigt Aktien, die festen Regeln entsprechen. Sie ist keine Kauf-Empfehlung
+    und sagt nichts darüber, wie es weitergeht. Der Stop ist ein Rechenvorschlag.</p>
+
+  <section class="karte rechner" aria-label="Positionsgrößen-Rechner">
+    <h2>Positionsgröße</h2>
+    <label>Kontogröße in €
+      <input id="konto" type="number" inputmode="decimal" min="0" step="100" placeholder="z. B. 5000"></label>
+    <label>Risiko pro Trade in %
+      <input id="risiko" type="number" inputmode="decimal" min="0.1" max="10" step="0.1" value="1"></label>
+    <p>Gibt an, wie viele Aktien du kaufen kannst, damit du am Stop höchstens diesen Anteil deines Kontos verlierst.</p>
+  </section>
+
+  <div class="leiste">
+    <div class="tabs" role="tablist" id="tabs"></div>
+    <label class="sortierung">Sortieren nach
+      <select id="sortierung">
+        <option value="rang">Rang (Trend × Gleichmäßigkeit)</option>
+        <option value="r3m">Anstieg 3 Monate</option>
+        <option value="stop_abstand">Kleinster Stop-Abstand</option>
+        <option value="abstand_hoch">Nähe zum 52-Wochen-Hoch</option>
+      </select></label>
+  </div>
+
+  <div id="inhalt"></div>
+
+  <details>
+    <summary>So liest du die Werte</summary>
+    <ul>
+      <li><b>Rang:</b> Trendstärke mal Gleichmäßigkeit. Oben stehen starke und zugleich ruhige Anstiege.</li>
+      <li><b>Gleichmäßigkeit:</b> 1,00 wäre eine perfekte Linie nach oben.</li>
+      <li><b>Über 50-Tage-Linie:</b> Je höher, desto weiter ist der Kurs schon vorausgelaufen.</li>
+      <li><b>Stop-Abstand:</b> So viel Prozent verlierst du pro Aktie, wenn der Stop greift.</li>
+      <li><b>Neu:</b> Stand beim letzten Lauf noch nicht auf der Liste.</li>
+    </ul>
+  </details>
+</main>
+
+<script>
+const zahl = (w, s = 1) => w.toLocaleString("de-DE", { minimumFractionDigits: s, maximumFractionDigits: s });
+const prozent = (w, s = 1) => (w > 0 ? "+" : "") + zahl(w, s) + " %";
+const el = (tag, klasse, text) => {
+  const e = document.createElement(tag);
+  if (klasse) e.className = klasse;
+  if (text !== undefined) e.textContent = text;
+  return e;
+};
+const merke = (k, w) => { try { localStorage.setItem(k, w); } catch (e) {} };
+const erinnere = (k) => { try { return localStorage.getItem(k); } catch (e) { return null; } };
+
+let daten = null, aktiv = 0;
+const konto = document.getElementById("konto"), risiko = document.getElementById("risiko");
+const sortierung = document.getElementById("sortierung"), inhalt = document.getElementById("inhalt");
+
+function positionsgroesse(k, waehrung) {
+  const kontoEur = parseFloat(konto.value), risikoPct = parseFloat(risiko.value);
+  if (!(kontoEur > 0) || !(risikoPct > 0)) return "Trag oben deine Kontogröße ein, dann steht hier die passende Stückzahl.";
+  const kursFaktor = waehrung === "USD" ? (daten.eurusd || null) : 1;
+  if (!kursFaktor) return "Kein Wechselkurs verfügbar, Stückzahl nicht berechenbar.";
+  const kursEur = k.kurs / kursFaktor, verlustJeAktie = (k.kurs - k.stop) / kursFaktor;
+  const maxVerlust = kontoEur * risikoPct / 100;
+  let stueck = Math.floor(maxVerlust / verlustJeAktie), gedeckelt = false;
+  if (stueck * kursEur > kontoEur) { stueck = Math.floor(kontoEur / kursEur); gedeckelt = true; }
+  if (stueck < 1) return "Bei diesem Risiko reicht es für keine ganze Aktie.";
+  return `${stueck} Stück ≈ ${zahl(stueck * kursEur, 0)} € Einsatz, Verlust am Stop ≈ ${zahl(stueck * verlustJeAktie, 0)} €`
+    + (gedeckelt ? " (durch Kontogröße begrenzt)" : "");
+}
+
+function wert(dl, name, text, klasse) {
+  const d = el("div"); d.append(el("dt", "", name), el("dd", klasse || "", text)); dl.append(d);
+}
+
+function zeichne() {
+  const m = daten.maerkte[aktiv];
+  inhalt.replaceChildren();
+  if (m.ampel) {
+    const a = el("div", "karte ampel");
+    const t = el("div");
+    t.append(el("strong", "", "Marktampel: " + m.ampel.text),
+      el("span", "", `Index ${prozent(m.ampel.ueber_sma200)} zur 200-Tage-Linie, ${prozent(m.ampel.r1m)} im letzten Monat`));
+    a.append(el("span", "punkt " + m.ampel.farbe), t);
+    inhalt.append(a);
+  }
+  inhalt.append(el("p", "zaehler",
+    `Kursstand ${m.datum_text}. ${m.geprueft} Aktien geprüft, ${m.treffer} erfüllen alle Regeln.`));
+  if (!m.kandidaten.length) {
+    inhalt.append(el("div", "karte leer",
+      "Heute erfüllt keine Aktie alle Regeln. Das ist ein Ergebnis und kein Fehler: Kein Trade ist auch eine Entscheidung."));
+    return;
+  }
+  const s = sortierung.value;
+  const liste = [...m.kandidaten].sort((a, b) =>
+    s === "r3m" ? b.r3m - a.r3m : s === "rang" ? a.rang - b.rang : a[s] - b[s]);
+  for (const k of liste) {
+    const karte = el("article", "karte"), kopf = el("div", "kopf"), titel = el("div", "titel");
+    const link = el("a", "", k.ticker);
+    link.href = "https://finance.yahoo.com/quote/" + encodeURIComponent(k.ticker);
+    link.target = "_blank"; link.rel = "noopener";
+    titel.append(link);
+    if (k.neu) titel.append(el("span", "neu", "NEU"));
+    titel.append(el("small", "", [k.name, k.sektor].filter(Boolean).join(" · ")));
+    kopf.append(el("span", "rang", k.rang + "."), titel, el("span", "kurs", zahl(k.kurs, 2) + " " + m.waehrung));
+    const dl = el("dl");
+    wert(dl, "1 Monat", prozent(k.r1m), k.r1m >= 0 ? "plus" : "minus");
+    wert(dl, "3 Monate", prozent(k.r3m), k.r3m >= 0 ? "plus" : "minus");
+    wert(dl, "6 Monate", prozent(k.r6m), k.r6m >= 0 ? "plus" : "minus");
+    wert(dl, "Unter 52-Wochen-Hoch", zahl(k.abstand_hoch) + " %");
+    wert(dl, "Gleichmäßigkeit", zahl(k.r2, 2));
+    wert(dl, "Über 50-Tage-Linie", prozent(k.ueber_sma50));
+    wert(dl, "Stop-Vorschlag", zahl(k.stop, 2) + " " + m.waehrung);
+    wert(dl, "Stop-Abstand", zahl(k.stop_abstand) + " %");
+    karte.append(kopf, dl, el("p", "groesse", positionsgroesse(k, m.waehrung)));
+    inhalt.append(karte);
+  }
+}
+
+function tabs() {
+  const leiste = document.getElementById("tabs");
+  leiste.replaceChildren();
+  daten.maerkte.forEach((m, i) => {
+    const b = el("button", "", `${m.name.split(" (")[0]} (${m.kandidaten.length})`);
+    b.type = "button"; b.setAttribute("role", "tab"); b.setAttribute("aria-selected", i === aktiv);
+    b.onclick = () => { aktiv = i; tabs(); zeichne(); };
+    leiste.append(b);
+  });
+}
+
+konto.value = erinnere("konto") || "";
+risiko.value = erinnere("risiko") || "1";
+konto.oninput = () => { merke("konto", konto.value); if (daten) zeichne(); };
+risiko.oninput = () => { merke("risiko", risiko.value); if (daten) zeichne(); };
+sortierung.onchange = () => daten && zeichne();
+
+fetch("data/latest.json", { cache: "no-store" })
+  .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
+  .then((d) => {
+    daten = d;
+    document.getElementById("stand").textContent = `Kursstand ${d.datum_text} · erstellt am ${d.erstellt_text}`;
+    tabs(); zeichne();
+  })
+  .catch(() => {
+    document.getElementById("stand").textContent = "Die Daten konnten nicht geladen werden.";
+    inhalt.append(el("div", "karte leer", "Noch kein Screener-Lauf vorhanden oder die Datei data/latest.json fehlt."));
+  });
+</script>
+</body>
+</html>
