@@ -14,13 +14,14 @@ from zoneinfo import ZoneInfo
 import pandas as pd
 import yaml
 
-from screener import bericht, daten, indikatoren, universum
+from screener import bericht, chart, daten, indikatoren, universum
 from screener.filter import REGELN, pruefe, rangliste
 
 WURZEL = Path(__file__).resolve().parent
 JSON_PFAD = WURZEL / "docs" / "data" / "latest.json"
 VERLAUF_PFAD = WURZEL / "docs" / "data" / "verlauf.csv"
 MD_PFAD = WURZEL / "ERGEBNISSE.md"
+CHART_ORDNER = WURZEL / "docs" / "charts"
 MIN_QUOTE = 0.7  # mindestens 70 % der Aktien müssen Kurse liefern, sonst Abbruch
 MONATE = ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August",
           "September", "Oktober", "November", "Dezember"]
@@ -63,6 +64,10 @@ def werte_markt_aus(schluessel: str, m: dict, aktien: pd.DataFrame, kurse: dict,
     top = rangliste(treffer, top_n)
     for k in top:
         k["neu"] = bool(vorher) and k["ticker"] not in vorher
+        k["chart"] = f"charts/{k['ticker']}.svg"
+        # Kürzel für TradingView. Tradegate liefert im Dashboard auch den Tagesverlauf, Xetra nur Tageskerzen
+        k["tv"] = ("TRADEGATE:" + k["ticker"].split(".")[0] if schluessel == "deutschland"
+                   else k["ticker"].replace("-", "."))
 
     ampel = indikatoren.marktampel(kurse[m["benchmark"]]) if m["benchmark"] in kurse else None
     return {"schluessel": schluessel, "name": m["name"], "waehrung": m["waehrung"],
@@ -121,6 +126,7 @@ def main() -> int:
         "fehlende_ticker": sorted(t for t in aktien["ticker"] if t not in kurse),
         "maerkte": ergebnis_maerkte,
     }
+    chart.schreibe_alle([k for m in ergebnis_maerkte for k in m["kandidaten"]], kurse, CHART_ORDNER)
     bericht.schreibe_json(ergebnis, JSON_PFAD)
     bericht.schreibe_markdown(ergebnis, MD_PFAD)
     bericht.schreibe_verlauf(ergebnis, VERLAUF_PFAD)

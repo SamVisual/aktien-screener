@@ -9,7 +9,7 @@ import pytest
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-from screener import bericht, indikatoren  # noqa: E402
+from screener import bericht, chart, indikatoren  # noqa: E402
 from screener.filter import pruefe, rangliste  # noqa: E402
 
 FILTER = {"min_anstieg_3_monate": 15, "min_anstieg_1_monat": 0, "max_abstand_52w_hoch": 15,
@@ -103,3 +103,18 @@ def test_verlauf_ersetzt_gleichen_tag(tmp_path):
     bericht.schreibe_verlauf(lauf("BBB"), pfad)
     zeilen = pfad.read_text().strip().splitlines()
     assert len(zeilen) == 2 and "BBB" in zeilen[1]
+
+
+def test_chart_ist_gueltiges_svg(tmp_path):
+    import xml.etree.ElementTree as ET
+    df = kurse(trend(0.003))
+    k = indikatoren.berechne(df)
+    wurzel = ET.fromstring(chart.zeichne(df, k["stop"]))
+    linien = [e for e in wurzel.iter() if e.tag.endswith("polyline")]
+    assert len(linien) == 3  # Kurs, 50-Tage-Linie, 200-Tage-Linie
+    assert all(len(l.get("points").split()) == 126 for l in linien)
+
+    chart.schreibe_alle([{"ticker": "AAA", "stop": k["stop"]}], {"AAA": df}, tmp_path)
+    (tmp_path / "ALT.svg").write_text("<svg/>")
+    chart.schreibe_alle([{"ticker": "BBB", "stop": k["stop"]}], {"BBB": df}, tmp_path)
+    assert [d.name for d in tmp_path.glob("*.svg")] == ["BBB.svg"]

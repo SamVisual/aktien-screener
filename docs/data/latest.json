@@ -1,6 +1,6 @@
 {
- "erstellt": "2026-12-04T04:56:39+00:00",
- "erstellt_text": "4. Dezember 2026 um 05:56 Uhr",
+ "erstellt": "2026-12-04T05:16:18+00:00",
+ "erstellt_text": "4. Dezember 2026 um 06:16 Uhr",
  "datum": "2026-12-03",
  "datum_text": "3. Dezember 2026",
  "eurusd": 1.0815,
@@ -70,7 +70,9 @@
      "umsatz_mio": 2409.2891,
      "datum": "2026-12-03",
      "rang": 1,
-     "neu": false
+     "neu": false,
+     "chart": "charts/MRNA.svg",
+     "tv": "MRNA"
     },
     {
      "ticker": "CRL",
@@ -96,7 +98,9 @@
      "umsatz_mio": 284.3619,
      "datum": "2026-12-03",
      "rang": 2,
-     "neu": false
+     "neu": false,
+     "chart": "charts/CRL.svg",
+     "tv": "CRL"
     },
     {
      "ticker": "A",
@@ -122,7 +126,9 @@
      "umsatz_mio": 371.5419,
      "datum": "2026-12-03",
      "rang": 3,
-     "neu": false
+     "neu": false,
+     "chart": "charts/A.svg",
+     "tv": "A"
     },
     {
      "ticker": "KR",
@@ -148,7 +154,9 @@
      "umsatz_mio": 424.0332,
      "datum": "2026-12-03",
      "rang": 4,
-     "neu": false
+     "neu": false,
+     "chart": "charts/KR.svg",
+     "tv": "KR"
     },
     {
      "ticker": "VTRS",
@@ -174,7 +182,9 @@
      "umsatz_mio": 209.6454,
      "datum": "2026-12-03",
      "rang": 5,
-     "neu": false
+     "neu": false,
+     "chart": "charts/VTRS.svg",
+     "tv": "VTRS"
     },
     {
      "ticker": "BDX",
@@ -200,7 +210,9 @@
      "umsatz_mio": 411.1917,
      "datum": "2026-12-03",
      "rang": 6,
-     "neu": false
+     "neu": false,
+     "chart": "charts/BDX.svg",
+     "tv": "BDX"
     },
     {
      "ticker": "BBY",
@@ -226,7 +238,9 @@
      "umsatz_mio": 325.3478,
      "datum": "2026-12-03",
      "rang": 7,
-     "neu": false
+     "neu": false,
+     "chart": "charts/BBY.svg",
+     "tv": "BBY"
     },
     {
      "ticker": "PG",
@@ -252,7 +266,9 @@
      "umsatz_mio": 1622.795,
      "datum": "2026-12-03",
      "rang": 8,
-     "neu": false
+     "neu": false,
+     "chart": "charts/PG.svg",
+     "tv": "PG"
     },
     {
      "ticker": "VLTO",
@@ -278,7 +294,9 @@
      "umsatz_mio": 248.9906,
      "datum": "2026-12-03",
      "rang": 9,
-     "neu": false
+     "neu": false,
+     "chart": "charts/VLTO.svg",
+     "tv": "VLTO"
     },
     {
      "ticker": "MAR",
@@ -304,7 +322,9 @@
      "umsatz_mio": 646.9974,
      "datum": "2026-12-03",
      "rang": 10,
-     "neu": false
+     "neu": false,
+     "chart": "charts/MAR.svg",
+     "tv": "MAR"
     },
     {
      "ticker": "WAT",
@@ -330,7 +350,9 @@
      "umsatz_mio": 430.0857,
      "datum": "2026-12-03",
      "rang": 11,
-     "neu": false
+     "neu": false,
+     "chart": "charts/WAT.svg",
+     "tv": "WAT"
     },
     {
      "ticker": "DIS",
@@ -356,7 +378,9 @@
      "umsatz_mio": 1478.0373,
      "datum": "2026-12-03",
      "rang": 12,
-     "neu": false
+     "neu": false,
+     "chart": "charts/DIS.svg",
+     "tv": "DIS"
     },
     {
      "ticker": "HLT",
@@ -369,7 +393,7 @@
      "sma200_steigt": true,
      "r1m": 1.443,
      "r3m": 17.4106,
-     "r6m": 9.1965,
+     "r6m": 9.1966,
      "abstand_hoch": 3.215,
      "ueber_sma50": 5.168,
      "r2": 0.6454,
@@ -382,7 +406,9 @@
      "umsatz_mio": 628.5532,
      "datum": "2026-12-03",
      "rang": 13,
-     "neu": false
+     "neu": false,
+     "chart": "charts/HLT.svg",
+     "tv": "HLT"
     }
    ]
   },
@@ -436,7 +462,9 @@
      "umsatz_mio": 24.1788,
      "datum": "2026-12-02",
      "rang": 1,
-     "neu": false
+     "neu": false,
+     "chart": "charts/SRT3.DE.svg",
+     "tv": "TRADEGATE:SRT3"
     }
    ]
   }

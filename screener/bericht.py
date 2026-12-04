@@ -50,7 +50,10 @@ def schreibe_markdown(ergebnis: dict, pfad: Path) -> None:
                      f"{_zahl(k['r1m'], 1, True)} % | {_zahl(k['r3m'], 1, True)} % | "
                      f"{_zahl(k['abstand_hoch'])} % | {_zahl(k['r2'], 2)} | "
                      f"{_zahl(k['stop'], 2)} | {_zahl(k['stop_abstand'])} % |")
-        z += [""]
+        z += ["", "### Kursverläufe (6 Monate)", ""]
+        for k in markt["kandidaten"]:
+            z += [f"**{k['rang']}. {k['ticker']} · {k['name']}**", "",
+                  f"![Kursverlauf {k['ticker']}](docs/{k['chart']})", ""]
     z += ["## So liest du die Liste", "",
           "- **Reihenfolge:** Trendstärke mal Gleichmäßigkeit. Oben stehen starke und zugleich ruhige Anstiege.",
           "- **Gleichmäßigkeit:** 1,00 wäre eine perfekte Linie nach oben. Unter 0,60 fliegt eine Aktie raus.",

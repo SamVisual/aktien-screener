@@ -65,6 +65,14 @@
   dd { margin: 0; font-weight: 600; font-variant-numeric: tabular-nums; }
   .plus { color: var(--plus); } .minus { color: var(--minus); }
   .groesse { margin: 14px 0 0; padding-top: 12px; border-top: 1px solid var(--linie); font-size: 0.9rem; }
+  .bild { display: block; width: 100%; height: auto; margin-top: 12px; }
+  .aktionen { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px; }
+  .aktionen button, .aktionen a { flex: 1 1 180px; text-align: center; padding: 10px 12px; font: inherit;
+    font-size: 0.9rem; font-weight: 600; cursor: pointer; text-decoration: none; color: var(--akzent);
+    background: var(--akzent-hell); border: 1px solid transparent; border-radius: 10px; }
+  .aktionen a { color: var(--text); background: transparent; border-color: var(--linie); }
+  .live { height: 440px; margin-top: 10px; border-radius: 10px; overflow: hidden; }
+  .live-hinweis { font-size: 0.8rem; color: var(--leise); margin: 6px 0 0; }
   .leer { text-align: center; color: var(--leise); padding: 28px 16px; }
   details { margin-top: 20px; font-size: 0.9rem; color: var(--leise); }
   details li { margin: 4px 0; }
@@ -103,6 +111,8 @@
   <details>
     <summary>So liest du die Werte</summary>
     <ul>
+      <li><b>Kursbild:</b> Tageskurse der letzten 6 Monate. Grün ist der Kurs, Orange die 50-Tage-Linie,
+        Grau gepunktet die 200-Tage-Linie, Rot gestrichelt der Stop-Vorschlag. Stand: letzter Screener-Lauf.</li>
       <li><b>Rang:</b> Trendstärke mal Gleichmäßigkeit. Oben stehen starke und zugleich ruhige Anstiege.</li>
       <li><b>Gleichmäßigkeit:</b> 1,00 wäre eine perfekte Linie nach oben.</li>
       <li><b>Über 50-Tage-Linie:</b> Je höher, desto weiter ist der Kurs schon vorausgelaufen.</li>
@@ -140,6 +150,24 @@ function positionsgroesse(k, waehrung) {
   if (stueck < 1) return "Bei diesem Risiko reicht es für keine ganze Aktie.";
   return `${stueck} Stück ≈ ${zahl(stueck * kursEur, 0)} € Einsatz, Verlust am Stop ≈ ${zahl(stueck * verlustJeAktie, 0)} €`
     + (gedeckelt ? " (durch Kontogröße begrenzt)" : "");
+}
+
+function liveChart(feld, symbol) {
+  // Offizielles Einbettungs-Widget von TradingView (Advanced Chart)
+  const rahmen = el("div", "tradingview-widget-container"), innen = el("div", "tradingview-widget-container__widget");
+  rahmen.style.height = innen.style.height = "100%";
+  rahmen.style.width = innen.style.width = "100%";
+  const skript = document.createElement("script");
+  skript.src = "https://s3.tradingview.com/external-embedding/embed-widget-advanced-chart.js";
+  skript.async = true;
+  skript.text = JSON.stringify({
+    autosize: true, symbol, interval: "15", timezone: "Europe/Berlin", style: "1", locale: "de_DE",
+    theme: matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light",
+    hide_side_toolbar: true, allow_symbol_change: false, calendar: false, save_image: false,
+    support_host: "https://www.tradingview.com",
+  });
+  rahmen.append(innen, skript);
+  feld.append(rahmen);
 }
 
 function wert(dl, name, text, klasse) {
@@ -185,7 +213,38 @@ function zeichne() {
     wert(dl, "Über 50-Tage-Linie", prozent(k.ueber_sma50));
     wert(dl, "Stop-Vorschlag", zahl(k.stop, 2) + " " + m.waehrung);
     wert(dl, "Stop-Abstand", zahl(k.stop_abstand) + " %");
-    karte.append(kopf, dl, el("p", "groesse", positionsgroesse(k, m.waehrung)));
+    karte.append(kopf);
+    if (k.chart) {
+      const bild = el("img", "bild");
+      bild.src = k.chart + "?v=" + encodeURIComponent(daten.erstellt);
+      bild.alt = `Kursverlauf ${k.ticker} über 6 Monate mit 50- und 200-Tage-Linie und Stop`;
+      bild.loading = "lazy"; bild.width = 640; bild.height = 280;
+      karte.append(bild);
+    }
+    karte.append(dl);
+    if (k.tv) {
+      const aktionen = el("div", "aktionen"), knopf = el("button", "", "Heutigen Verlauf einblenden");
+      const extern = el("a", "", "Bei TradingView öffnen");
+      extern.href = "https://de.tradingview.com/chart/?symbol=" + encodeURIComponent(k.tv);
+      extern.target = "_blank"; extern.rel = "noopener";
+      knopf.type = "button"; knopf.setAttribute("aria-expanded", "false");
+      knopf.onclick = () => {
+        const offen = karte.querySelector(".live");
+        if (offen) {
+          offen.remove(); karte.querySelector(".live-hinweis").remove();
+          knopf.textContent = "Heutigen Verlauf einblenden"; knopf.setAttribute("aria-expanded", "false");
+          return;
+        }
+        const feld = el("div", "live");
+        aktionen.after(feld, el("p", "live-hinweis",
+          "Chart von TradingView. Aktienkurse sind hier aus Lizenzgründen verzögert, meist um 15 Minuten."));
+        liveChart(feld, k.tv);
+        knopf.textContent = "Verlauf ausblenden"; knopf.setAttribute("aria-expanded", "true");
+      };
+      aktionen.append(knopf, extern);
+      karte.append(aktionen);
+    }
+    karte.append(el("p", "groesse", positionsgroesse(k, m.waehrung)));
     inhalt.append(karte);
   }
 }

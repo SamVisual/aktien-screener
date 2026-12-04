@@ -24,6 +24,60 @@ Kursstand: 3. Dezember 2026. Geprüft: 511 Aktien, alle Regeln erfüllt: 13.
 | 12 | [DIS](https://finance.yahoo.com/quote/DIS) Walt Disney Company (The) | 129,95 | +13,8 % | +21,3 % | 1,3 % | 0,73 | 121,49 | 6,5 % |
 | 13 | [HLT](https://finance.yahoo.com/quote/HLT) Hilton Worldwide | 368,93 | +1,4 % | +17,4 % | 3,2 % | 0,65 | 350,48 | 5,0 % |
 
+### Kursverläufe (6 Monate)
+
+**1. MRNA · Moderna**
+
+![Kursverlauf MRNA](docs/charts/MRNA.svg)
+
+**2. CRL · Charles River Laboratories**
+
+![Kursverlauf CRL](docs/charts/CRL.svg)
+
+**3. A · Agilent Technologies**
+
+![Kursverlauf A](docs/charts/A.svg)
+
+**4. KR · Kroger**
+
+![Kursverlauf KR](docs/charts/KR.svg)
+
+**5. VTRS · Viatris**
+
+![Kursverlauf VTRS](docs/charts/VTRS.svg)
+
+**6. BDX · Becton Dickinson**
+
+![Kursverlauf BDX](docs/charts/BDX.svg)
+
+**7. BBY · Best Buy**
+
+![Kursverlauf BBY](docs/charts/BBY.svg)
+
+**8. PG · Procter & Gamble**
+
+![Kursverlauf PG](docs/charts/PG.svg)
+
+**9. VLTO · Veralto**
+
+![Kursverlauf VLTO](docs/charts/VLTO.svg)
+
+**10. MAR · Marriott International**
+
+![Kursverlauf MAR](docs/charts/MAR.svg)
+
+**11. WAT · Waters Corporation**
+
+![Kursverlauf WAT](docs/charts/WAT.svg)
+
+**12. DIS · Walt Disney Company (The)**
+
+![Kursverlauf DIS](docs/charts/DIS.svg)
+
+**13. HLT · Hilton Worldwide**
+
+![Kursverlauf HLT](docs/charts/HLT.svg)
+
 ## Deutschland (DAX + MDAX)
 
 **Marktampel:** 🟢 Aufwärtstrend – Rückenwind für Long-Trades (Index +3,2 % zur 200-Tage-Linie, -2,4 % im letzten Monat)
@@ -33,6 +87,12 @@ Kursstand: 2. Dezember 2026. Geprüft: 89 Aktien, alle Regeln erfüllt: 1.
 | # | Aktie | Kurs (EUR) | 1 Monat | 3 Monate | unter 52W-Hoch | Gleichmäßigkeit | Stop (EUR) | Stop-Abstand |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|
 | 1 | [SRT3.DE](https://finance.yahoo.com/quote/SRT3.DE) Sartorius | 300,70 | +2,7 % | +26,8 % | 1,5 % | 0,86 | 282,36 | 6,1 % |
+
+### Kursverläufe (6 Monate)
+
+**1. SRT3.DE · Sartorius**
+
+![Kursverlauf SRT3.DE](docs/charts/SRT3.DE.svg)
 
 ## So liest du die Liste
 
@@ -65,4 +125,4 @@ Kursstand: 2. Dezember 2026. Geprüft: 89 Aktien, alle Regeln erfüllt: 1.
 - Genug Handelsumsatz: 88
 - Kurs bewegt sich noch (kein Stillstand, z. B. nach Übernahmeangebot): 88
 
-_Erstellt am 4. Dezember 2026 um 05:56 Uhr. Kursdaten: Yahoo Finance._
+_Erstellt am 4. Dezember 2026 um 06:16 Uhr. Kursdaten: Yahoo Finance._

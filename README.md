@@ -13,6 +13,7 @@ und kann nicht vorhersagen, wie es weitergeht. Ob und wann du einsteigst, entsch
 - Er lädt die Tageskurse von rund 600 Aktien (S&P 500, Nasdaq 100, DAX, MDAX) von Yahoo Finance.
 - Er prüft jede Aktie gegen die Regeln unten und sortiert die Treffer.
 - Er speichert das Ergebnis in [`ERGEBNISSE.md`](ERGEBNISSE.md) und fürs Dashboard in `docs/data/latest.json`.
+- Er zeichnet für jeden Kandidaten ein Kursbild (6 Monate, mit 50- und 200-Tage-Linie und Stop).
 - Montags aktualisiert er zusätzlich die Aktienlisten von S&P 500, Nasdaq 100 und DAX.
 
 Schlägt ein Lauf fehl (zum Beispiel weil Yahoo gerade keine Daten liefert), bleibt die letzte
@@ -52,7 +53,9 @@ Nach etwa drei Minuten ist die Liste aktualisiert.
 
 ## Dashboard einschalten (optional)
 
-Das Dashboard zeigt die Liste als Karten und rechnet die Positionsgröße aus.
+Das Dashboard zeigt die Liste als Karten mit Kursbild und rechnet die Positionsgröße aus.
+Pro Aktie lässt sich der heutige Kursverlauf von TradingView einblenden. Aktienkurse sind dort
+aus Lizenzgründen verzögert (meist 15 Minuten). Echtzeitkurse zeigt dir dein Broker.
 Einmalig aktivieren: **Settings → Pages → Source: „Deploy from a branch“ → Branch `main`, Ordner `/docs` → Save**.
 Danach ist es unter `https://samvisual.github.io/aktien-screener/` erreichbar.
 
@@ -78,6 +81,6 @@ Bei einem privaten Repo braucht GitHub Pages einen bezahlten GitHub-Tarif. Die S
 | `screener/` | Rechenlogik (Kurse laden, Kennzahlen, Filter, Bericht) |
 | `data/universum.csv` | Liste der geprüften Aktien |
 | `ERGEBNISSE.md` | Aktuelle Rangliste |
-| `docs/` | Dashboard und Ergebnisdaten |
+| `docs/` | Dashboard, Ergebnisdaten und Kursbilder (`docs/charts/`) |
 | `tests/` | Automatische Prüfung der Rechenlogik |
 | `.github/workflows/screener.yml` | Zeitplan für den automatischen Lauf |
