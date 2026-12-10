@@ -1,106 +1,106 @@
-# Aktien-Screener: Kandidaten vom 8. Dezember 2026
+# Aktien-Screener: Kandidaten vom 10. Dezember 2026
 
 > Diese Liste zeigt Aktien, die festen Regeln entsprechen. Sie ist keine Kauf-Empfehlung und sagt nichts darüber, wie es weitergeht. Der Stop ist ein Rechenvorschlag aus der üblichen Tagesschwankung.
 
 ## USA (S&P 500 + Nasdaq 100)
 
-**Marktampel:** 🔴 Unter der 200-Tage-Linie – Long-Trades haben Gegenwind (Index -1,5 % zur 200-Tage-Linie, -1,6 % im letzten Monat)
+**Marktampel:** 🔴 Unter der 200-Tage-Linie – Long-Trades haben Gegenwind (Index -1,6 % zur 200-Tage-Linie, -3,9 % im letzten Monat)
 
-Kursstand: 8. Dezember 2026. Geprüft: 512 Aktien, alle Regeln erfüllt: 31.
+Kursstand: 9. Dezember 2026. Geprüft: 512 Aktien, alle Regeln erfüllt: 20.
 
 | # | Aktie | Kurs (USD) | 1 Monat | 3 Monate | unter 52W-Hoch | Gleichmäßigkeit | Stop (USD) | Stop-Abstand |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|
-| 1 | [MRNA](https://finance.yahoo.com/quote/MRNA) Moderna | 256,68 | +1,0 % | +89,3 % | 8,6 % | 0,69 | 215,24 | 16,1 % |
-| 2 | [GILD](https://finance.yahoo.com/quote/GILD) Gilead Sciences | 171,72 | +2,9 % | +18,6 % | 4,4 % | 0,89 | 161,55 | 5,9 % |
-| 3 | [MCK](https://finance.yahoo.com/quote/MCK) McKesson | 1.084,41 | +2,3 % | +21,7 % | 3,2 % | 0,84 | 1.027,75 | 5,2 % |
-| 4 | [CRL](https://finance.yahoo.com/quote/CRL) Charles River Laboratories | 341,69 | +1,2 % | +22,8 % | 10,0 % | 0,73 | 302,85 | 11,4 % |
-| 5 | [KR](https://finance.yahoo.com/quote/KR) Kroger | 69,51 | +3,2 % | +23,8 % | 7,6 % | 0,88 | 63,96 | 8,0 % |
-| 6 | [VTRS](https://finance.yahoo.com/quote/VTRS) Viatris | 20,21 | +2,1 % | +23,2 % | 4,1 % | 0,85 | 18,78 | 7,1 % |
-| 7 | [TYL](https://finance.yahoo.com/quote/TYL) Tyler Technologies 🆕 | 423,29 | +0,6 % | +23,5 % | 10,3 % | 0,67 | 391,49 | 7,5 % |
-| 8 | [A](https://finance.yahoo.com/quote/A) Agilent Technologies | 184,04 | +5,3 % | +27,3 % | 2,6 % | 0,82 | 170,88 | 7,1 % |
-| 9 | [MAR](https://finance.yahoo.com/quote/MAR) Marriott International | 432,09 | +3,9 % | +30,6 % | 0,3 % | 0,77 | 412,26 | 4,6 % |
-| 10 | [BBY](https://finance.yahoo.com/quote/BBY) Best Buy | 101,75 | +2,1 % | +16,8 % | 5,4 % | 0,80 | 92,80 | 8,8 % |
-| 11 | [PG](https://finance.yahoo.com/quote/PG) Procter & Gamble | 177,08 | +7,1 % | +25,0 % | 0,7 % | 0,86 | 170,62 | 3,6 % |
-| 12 | [VLTO](https://finance.yahoo.com/quote/VLTO) Veralto | 118,42 | +1,1 % | +25,2 % | 2,9 % | 0,71 | 112,89 | 4,7 % |
-| 13 | [BDX](https://finance.yahoo.com/quote/BDX) Becton Dickinson | 214,56 | +1,3 % | +19,3 % | 3,7 % | 0,77 | 202,80 | 5,5 % |
-| 14 | [MO](https://finance.yahoo.com/quote/MO) Altria | 78,95 | +3,7 % | +18,1 % | 1,7 % | 0,86 | 74,69 | 5,4 % |
-| 15 | [CDW](https://finance.yahoo.com/quote/CDW) CDW Corporation 🆕 | 184,17 | +17,8 % | +29,9 % | 2,5 % | 0,63 | 163,01 | 11,5 % |
+| 1 | [GILD](https://finance.yahoo.com/quote/GILD) Gilead Sciences | 171,57 | +1,3 % | +19,1 % | 4,5 % | 0,88 | 161,37 | 5,9 % |
+| 2 | [MCK](https://finance.yahoo.com/quote/MCK) McKesson | 1.073,41 | +1,4 % | +22,0 % | 4,2 % | 0,84 | 1.015,66 | 5,4 % |
+| 3 | [KR](https://finance.yahoo.com/quote/KR) Kroger | 68,12 | +0,7 % | +20,3 % | 9,5 % | 0,88 | 62,61 | 8,1 % |
+| 4 | [CBOE](https://finance.yahoo.com/quote/CBOE) Cboe Global Markets 🆕 | 383,82 | +9,1 % | +33,8 % | 1,9 % | 0,62 | 356,26 | 7,2 % |
+| 5 | [MAR](https://finance.yahoo.com/quote/MAR) Marriott International | 426,33 | +2,4 % | +29,8 % | 2,1 % | 0,77 | 405,19 | 5,0 % |
+| 6 | [TYL](https://finance.yahoo.com/quote/TYL) Tyler Technologies | 422,38 | +1,0 % | +25,9 % | 10,1 % | 0,67 | 390,58 | 7,5 % |
+| 7 | [A](https://finance.yahoo.com/quote/A) Agilent Technologies | 182,74 | +1,4 % | +27,9 % | 3,3 % | 0,82 | 169,79 | 7,1 % |
+| 8 | [PG](https://finance.yahoo.com/quote/PG) Procter & Gamble | 176,53 | +4,9 % | +24,3 % | 1,0 % | 0,86 | 170,14 | 3,6 % |
+| 9 | [VLTO](https://finance.yahoo.com/quote/VLTO) Veralto | 118,31 | +0,2 % | +26,8 % | 3,0 % | 0,71 | 112,73 | 4,7 % |
+| 10 | [CDW](https://finance.yahoo.com/quote/CDW) CDW Corporation | 183,67 | +12,0 % | +29,3 % | 2,7 % | 0,65 | 163,12 | 11,2 % |
+| 11 | [MO](https://finance.yahoo.com/quote/MO) Altria | 78,56 | +3,6 % | +16,0 % | 2,2 % | 0,87 | 74,34 | 5,4 % |
+| 12 | [CME](https://finance.yahoo.com/quote/CME) CME Group 🆕 | 323,36 | +6,2 % | +18,0 % | 0,3 % | 0,79 | 309,29 | 4,4 % |
+| 13 | [DIS](https://finance.yahoo.com/quote/DIS) Walt Disney Company (The) 🆕 | 133,17 | +11,8 % | +25,8 % | 0,5 % | 0,72 | 126,19 | 5,2 % |
+| 14 | [V](https://finance.yahoo.com/quote/V) Visa Inc. 🆕 | 439,72 | +4,4 % | +20,0 % | 0,4 % | 0,78 | 418,68 | 4,8 % |
+| 15 | [COST](https://finance.yahoo.com/quote/COST) Costco 🆕 | 1.081,25 | +4,3 % | +23,4 % | 3,3 % | 0,68 | 1.036,05 | 4,2 % |
 
 ### Kursverläufe (6 Monate)
 
-**1. MRNA · Moderna**
-
-![Kursverlauf MRNA](docs/charts/MRNA.svg)
-
-**2. GILD · Gilead Sciences**
+**1. GILD · Gilead Sciences**
 
 ![Kursverlauf GILD](docs/charts/GILD.svg)
 
-**3. MCK · McKesson**
+**2. MCK · McKesson**
 
 ![Kursverlauf MCK](docs/charts/MCK.svg)
 
-**4. CRL · Charles River Laboratories**
-
-![Kursverlauf CRL](docs/charts/CRL.svg)
-
-**5. KR · Kroger**
+**3. KR · Kroger**
 
 ![Kursverlauf KR](docs/charts/KR.svg)
 
-**6. VTRS · Viatris**
+**4. CBOE · Cboe Global Markets**
 
-![Kursverlauf VTRS](docs/charts/VTRS.svg)
+![Kursverlauf CBOE](docs/charts/CBOE.svg)
 
-**7. TYL · Tyler Technologies**
-
-![Kursverlauf TYL](docs/charts/TYL.svg)
-
-**8. A · Agilent Technologies**
-
-![Kursverlauf A](docs/charts/A.svg)
-
-**9. MAR · Marriott International**
+**5. MAR · Marriott International**
 
 ![Kursverlauf MAR](docs/charts/MAR.svg)
 
-**10. BBY · Best Buy**
+**6. TYL · Tyler Technologies**
 
-![Kursverlauf BBY](docs/charts/BBY.svg)
+![Kursverlauf TYL](docs/charts/TYL.svg)
 
-**11. PG · Procter & Gamble**
+**7. A · Agilent Technologies**
+
+![Kursverlauf A](docs/charts/A.svg)
+
+**8. PG · Procter & Gamble**
 
 ![Kursverlauf PG](docs/charts/PG.svg)
 
-**12. VLTO · Veralto**
+**9. VLTO · Veralto**
 
 ![Kursverlauf VLTO](docs/charts/VLTO.svg)
 
-**13. BDX · Becton Dickinson**
-
-![Kursverlauf BDX](docs/charts/BDX.svg)
-
-**14. MO · Altria**
-
-![Kursverlauf MO](docs/charts/MO.svg)
-
-**15. CDW · CDW Corporation**
+**10. CDW · CDW Corporation**
 
 ![Kursverlauf CDW](docs/charts/CDW.svg)
 
+**11. MO · Altria**
+
+![Kursverlauf MO](docs/charts/MO.svg)
+
+**12. CME · CME Group**
+
+![Kursverlauf CME](docs/charts/CME.svg)
+
+**13. DIS · Walt Disney Company (The)**
+
+![Kursverlauf DIS](docs/charts/DIS.svg)
+
+**14. V · Visa Inc.**
+
+![Kursverlauf V](docs/charts/V.svg)
+
+**15. COST · Costco**
+
+![Kursverlauf COST](docs/charts/COST.svg)
+
 ## Deutschland (DAX + MDAX)
 
-**Marktampel:** 🟢 Aufwärtstrend – Rückenwind für Long-Trades (Index +2,9 % zur 200-Tage-Linie, -1,9 % im letzten Monat)
+**Marktampel:** 🟢 Aufwärtstrend – Rückenwind für Long-Trades (Index +3,1 % zur 200-Tage-Linie, -3,2 % im letzten Monat)
 
-Kursstand: 7. Dezember 2026. Geprüft: 89 Aktien, alle Regeln erfüllt: 5.
+Kursstand: 10. Dezember 2026. Geprüft: 89 Aktien, alle Regeln erfüllt: 5.
 
 | # | Aktie | Kurs (EUR) | 1 Monat | 3 Monate | unter 52W-Hoch | Gleichmäßigkeit | Stop (EUR) | Stop-Abstand |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|
-| 1 | [SRT3.DE](https://finance.yahoo.com/quote/SRT3.DE) Sartorius | 303,40 | +4,6 % | +28,1 % | 0,7 % | 0,86 | 284,19 | 6,3 % |
-| 2 | [HNR1.DE](https://finance.yahoo.com/quote/HNR1.DE) Hannover Re 🆕 | 299,40 | +2,2 % | +21,8 % | 3,2 % | 0,84 | 286,29 | 4,4 % |
-| 3 | [MUV2.DE](https://finance.yahoo.com/quote/MUV2.DE) Munich Re 🆕 | 582,60 | +2,4 % | +17,5 % | 3,4 % | 0,72 | 557,49 | 4,3 % |
-| 4 | [TLX.DE](https://finance.yahoo.com/quote/TLX.DE) Talanx 🆕 | 138,40 | +6,5 % | +16,1 % | 1,0 % | 0,72 | 132,22 | 4,5 % |
-| 5 | [SHL.DE](https://finance.yahoo.com/quote/SHL.DE) Siemens Healthineers 🆕 | 44,81 | +0,3 % | +15,8 % | 2,9 % | 0,61 | 43,05 | 3,9 % |
+| 1 | [SRT3.DE](https://finance.yahoo.com/quote/SRT3.DE) Sartorius | 302,90 | +2,8 % | +32,9 % | 1,9 % | 0,86 | 286,58 | 5,4 % |
+| 2 | [ZAL.DE](https://finance.yahoo.com/quote/ZAL.DE) Zalando 🆕 | 28,73 | +3,5 % | +27,2 % | 5,6 % | 0,68 | 26,66 | 7,2 % |
+| 3 | [HNR1.DE](https://finance.yahoo.com/quote/HNR1.DE) Hannover Re | 297,20 | +0,9 % | +17,0 % | 3,9 % | 0,85 | 285,20 | 4,0 % |
+| 4 | [HEN3.DE](https://finance.yahoo.com/quote/HEN3.DE) Henkel 🆕 | 89,02 | +1,6 % | +21,7 % | 2,1 % | 0,64 | 86,36 | 3,0 % |
+| 5 | [MRK.DE](https://finance.yahoo.com/quote/MRK.DE) Merck 🆕 | 156,15 | +3,0 % | +19,6 % | 2,3 % | 0,63 | 149,44 | 4,3 % |
 
 ### Kursverläufe (6 Monate)
 
@@ -108,21 +108,21 @@ Kursstand: 7. Dezember 2026. Geprüft: 89 Aktien, alle Regeln erfüllt: 5.
 
 ![Kursverlauf SRT3.DE](docs/charts/SRT3.DE.svg)
 
-**2. HNR1.DE · Hannover Re**
+**2. ZAL.DE · Zalando**
+
+![Kursverlauf ZAL.DE](docs/charts/ZAL.DE.svg)
+
+**3. HNR1.DE · Hannover Re**
 
 ![Kursverlauf HNR1.DE](docs/charts/HNR1.DE.svg)
 
-**3. MUV2.DE · Munich Re**
+**4. HEN3.DE · Henkel**
 
-![Kursverlauf MUV2.DE](docs/charts/MUV2.DE.svg)
+![Kursverlauf HEN3.DE](docs/charts/HEN3.DE.svg)
 
-**4. TLX.DE · Talanx**
+**5. MRK.DE · Merck**
 
-![Kursverlauf TLX.DE](docs/charts/TLX.DE.svg)
-
-**5. SHL.DE · Siemens Healthineers**
-
-![Kursverlauf SHL.DE](docs/charts/SHL.DE.svg)
+![Kursverlauf MRK.DE](docs/charts/MRK.DE.svg)
 
 ## So liest du die Liste
 
@@ -135,24 +135,24 @@ Kursstand: 7. Dezember 2026. Geprüft: 89 Aktien, alle Regeln erfüllt: 5.
 
 **USA (S&P 500 + Nasdaq 100)** (512 geprüft)
 
-- Kurs über 50-Tage-Linie, diese über 200-Tage-Linie, 200-Tage-Linie steigt: 181
-- Nah am 52-Wochen-Hoch: 270
-- Genug Anstieg in 3 Monaten: 100
-- Letzter Monat nicht negativ: 295
-- Gleichmäßiger Anstieg: 133
+- Kurs über 50-Tage-Linie, diese über 200-Tage-Linie, 200-Tage-Linie steigt: 177
+- Nah am 52-Wochen-Hoch: 275
+- Genug Anstieg in 3 Monaten: 107
+- Letzter Monat nicht negativ: 207
+- Gleichmäßiger Anstieg: 138
 - Kein einzelner Kurssprung: 482
 - Genug Handelsumsatz: 512
 - Kurs bewegt sich noch (kein Stillstand, z. B. nach Übernahmeangebot): 511
 
 **Deutschland (DAX + MDAX)** (89 geprüft)
 
-- Kurs über 50-Tage-Linie, diese über 200-Tage-Linie, 200-Tage-Linie steigt: 27
-- Nah am 52-Wochen-Hoch: 40
-- Genug Anstieg in 3 Monaten: 17
-- Letzter Monat nicht negativ: 45
-- Gleichmäßiger Anstieg: 32
+- Kurs über 50-Tage-Linie, diese über 200-Tage-Linie, 200-Tage-Linie steigt: 29
+- Nah am 52-Wochen-Hoch: 39
+- Genug Anstieg in 3 Monaten: 14
+- Letzter Monat nicht negativ: 34
+- Gleichmäßiger Anstieg: 35
 - Kein einzelner Kurssprung: 89
 - Genug Handelsumsatz: 88
 - Kurs bewegt sich noch (kein Stillstand, z. B. nach Übernahmeangebot): 88
 
-_Erstellt am 9. Dezember 2026 um 07:55 Uhr. Kursdaten: Yahoo Finance._
+_Erstellt am 10. Dezember 2026 um 11:35 Uhr. Kursdaten: Yahoo Finance._
