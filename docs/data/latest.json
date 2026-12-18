@@ -1,9 +1,9 @@
 {
- "erstellt": "2026-12-17T02:37:59+00:00",
- "erstellt_text": "17. Dezember 2026 um 03:37 Uhr",
+ "erstellt": "2026-12-18T01:37:13+00:00",
+ "erstellt_text": "18. Dezember 2026 um 02:37 Uhr",
  "datum": "2026-12-16",
  "datum_text": "16. Dezember 2026",
- "eurusd": 1.0685,
+ "eurusd": 1.0741,
  "einstellungen": {
   "filter": {
    "min_anstieg_3_monate": 15,
@@ -29,9 +29,9 @@
    "ampel": {
     "farbe": "rot",
     "text": "Unter der 200-Tage-Linie – Long-Trades haben Gegenwind",
-    "stand": 6974.0801,
-    "ueber_sma200": -5.4417,
-    "r1m": -5.9665
+    "stand": 7196.6001,
+    "ueber_sma200": -2.4462,
+    "r1m": -1.9608
    },
    "geprueft": 512,
    "treffer": 5,
@@ -70,7 +70,7 @@
      "umsatz_mio": 229.1633,
      "datum": "2026-12-16",
      "rang": 1,
-     "neu": true,
+     "neu": false,
      "chart": "charts/CDW.svg",
      "tv": "CDW"
     },
@@ -126,7 +126,7 @@
      "umsatz_mio": 306.7861,
      "datum": "2026-12-16",
      "rang": 3,
-     "neu": true,
+     "neu": false,
      "chart": "charts/CRL.svg",
      "tv": "CRL"
     },
@@ -154,7 +154,7 @@
      "umsatz_mio": 337.0227,
      "datum": "2026-12-16",
      "rang": 4,
-     "neu": true,
+     "neu": false,
      "chart": "charts/A.svg",
      "tv": "A"
     },
@@ -182,7 +182,7 @@
      "umsatz_mio": 251.1632,
      "datum": "2026-12-16",
      "rang": 5,
-     "neu": true,
+     "neu": false,
      "chart": "charts/LH.svg",
      "tv": "LH"
     }
@@ -192,8 +192,8 @@
    "schluessel": "deutschland",
    "name": "Deutschland (DAX + MDAX)",
    "waehrung": "EUR",
-   "datum": "2026-12-15",
-   "datum_text": "15. Dezember 2026",
+   "datum": "2026-12-16",
+   "datum_text": "16. Dezember 2026",
    "ampel": {
     "farbe": "rot",
     "text": "Unter der 200-Tage-Linie – Long-Trades haben Gegenwind",
@@ -202,18 +202,75 @@
     "r1m": -4.6918
    },
    "geprueft": 89,
-   "treffer": 0,
+   "treffer": 2,
    "regel_zaehler": {
-    "trend": 25,
-    "hoch": 37,
-    "anstieg_3m": 12,
-    "anstieg_1m": 25,
-    "gleichmaessig": 35,
+    "trend": 21,
+    "hoch": 34,
+    "anstieg_3m": 13,
+    "anstieg_1m": 29,
+    "gleichmaessig": 37,
     "kein_sprung": 89,
     "umsatz": 88,
     "bewegung": 88
    },
-   "kandidaten": []
+   "kandidaten": [
+    {
+     "ticker": "SRT3.DE",
+     "name": "Sartorius",
+     "index": "MDAX",
+     "sektor": "",
+     "kurs": 291.7,
+     "sma50": 285.634,
+     "sma200": 244.3884,
+     "sma200_steigt": true,
+     "r1m": 0.0686,
+     "r3m": 17.9539,
+     "r6m": 37.1415,
+     "abstand_hoch": 5.507,
+     "ueber_sma50": 2.1237,
+     "r2": 0.8408,
+     "steigung_jahr": 120.7888,
+     "score": 101.5542,
+     "max_tagessprung": 4.8617,
+     "atr_pct": 2.3091,
+     "stop": 274.8607,
+     "stop_abstand": 5.7728,
+     "umsatz_mio": 21.2108,
+     "datum": "2026-12-16",
+     "rang": 1,
+     "neu": false,
+     "chart": "charts/SRT3.DE.svg",
+     "tv": "TRADEGATE:SRT3"
+    },
+    {
+     "ticker": "SHL.DE",
+     "name": "Siemens Healthineers",
+     "index": "DAX",
+     "sektor": "Medical Equipment",
+     "kurs": 43.66,
+     "sma50": 42.8464,
+     "sma200": 38.184,
+     "sma200_steigt": true,
+     "r1m": 0.8314,
+     "r3m": 15.5944,
+     "r6m": 26.4774,
+     "abstand_hoch": 5.3967,
+     "ueber_sma50": 1.8989,
+     "r2": 0.6791,
+     "steigung_jahr": 59.7614,
+     "score": 40.5828,
+     "max_tagessprung": 3.4602,
+     "atr_pct": 1.5755,
+     "stop": 41.9404,
+     "stop_abstand": 3.9387,
+     "umsatz_mio": 35.5034,
+     "datum": "2026-12-16",
+     "rang": 2,
+     "neu": false,
+     "chart": "charts/SHL.DE.svg",
+     "tv": "TRADEGATE:SHL"
+    }
+   ]
   }
  ]
 }

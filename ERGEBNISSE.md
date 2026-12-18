@@ -4,17 +4,17 @@
 
 ## USA (S&P 500 + Nasdaq 100)
 
-**Marktampel:** 🔴 Unter der 200-Tage-Linie – Long-Trades haben Gegenwind (Index -5,4 % zur 200-Tage-Linie, -6,0 % im letzten Monat)
+**Marktampel:** 🔴 Unter der 200-Tage-Linie – Long-Trades haben Gegenwind (Index -2,4 % zur 200-Tage-Linie, -2,0 % im letzten Monat)
 
 Kursstand: 16. Dezember 2026. Geprüft: 512 Aktien, alle Regeln erfüllt: 5.
 
 | # | Aktie | Kurs (USD) | 1 Monat | 3 Monate | unter 52W-Hoch | Gleichmäßigkeit | Stop (USD) | Stop-Abstand |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|
-| 1 | [CDW](https://finance.yahoo.com/quote/CDW) CDW Corporation 🆕 | 173,81 | +5,3 % | +17,0 % | 8,0 % | 0,69 | 155,97 | 10,3 % |
+| 1 | [CDW](https://finance.yahoo.com/quote/CDW) CDW Corporation | 173,81 | +5,3 % | +17,0 % | 8,0 % | 0,69 | 155,97 | 10,3 % |
 | 2 | [DIS](https://finance.yahoo.com/quote/DIS) Walt Disney Company (The) | 126,24 | +7,2 % | +20,8 % | 5,3 % | 0,75 | 119,98 | 5,0 % |
-| 3 | [CRL](https://finance.yahoo.com/quote/CRL) Charles River Laboratories 🆕 | 338,76 | +1,0 % | +20,3 % | 10,8 % | 0,65 | 303,66 | 10,4 % |
-| 4 | [A](https://finance.yahoo.com/quote/A) Agilent Technologies 🆕 | 183,41 | +6,1 % | +17,5 % | 3,0 % | 0,76 | 172,99 | 5,7 % |
-| 5 | [LH](https://finance.yahoo.com/quote/LH) Labcorp 🆕 | 379,70 | +2,1 % | +17,9 % | 2,3 % | 0,60 | 361,80 | 4,7 % |
+| 3 | [CRL](https://finance.yahoo.com/quote/CRL) Charles River Laboratories | 338,76 | +1,0 % | +20,3 % | 10,8 % | 0,65 | 303,66 | 10,4 % |
+| 4 | [A](https://finance.yahoo.com/quote/A) Agilent Technologies | 183,41 | +6,1 % | +17,5 % | 3,0 % | 0,76 | 172,99 | 5,7 % |
+| 5 | [LH](https://finance.yahoo.com/quote/LH) Labcorp | 379,70 | +2,1 % | +17,9 % | 2,3 % | 0,60 | 361,80 | 4,7 % |
 
 ### Kursverläufe (6 Monate)
 
@@ -42,9 +42,22 @@ Kursstand: 16. Dezember 2026. Geprüft: 512 Aktien, alle Regeln erfüllt: 5.
 
 **Marktampel:** 🔴 Unter der 200-Tage-Linie – Long-Trades haben Gegenwind (Index -0,9 % zur 200-Tage-Linie, -4,7 % im letzten Monat)
 
-Kursstand: 15. Dezember 2026. Geprüft: 89 Aktien, alle Regeln erfüllt: 0.
+Kursstand: 16. Dezember 2026. Geprüft: 89 Aktien, alle Regeln erfüllt: 2.
 
-Heute erfüllt keine Aktie alle Regeln. Das ist ein Ergebnis und kein Fehler: Kein Trade ist auch eine Entscheidung.
+| # | Aktie | Kurs (EUR) | 1 Monat | 3 Monate | unter 52W-Hoch | Gleichmäßigkeit | Stop (EUR) | Stop-Abstand |
+|--:|:--|--:|--:|--:|--:|--:|--:|--:|
+| 1 | [SRT3.DE](https://finance.yahoo.com/quote/SRT3.DE) Sartorius | 291,70 | +0,1 % | +18,0 % | 5,5 % | 0,84 | 274,86 | 5,8 % |
+| 2 | [SHL.DE](https://finance.yahoo.com/quote/SHL.DE) Siemens Healthineers | 43,66 | +0,8 % | +15,6 % | 5,4 % | 0,68 | 41,94 | 3,9 % |
+
+### Kursverläufe (6 Monate)
+
+**1. SRT3.DE · Sartorius**
+
+![Kursverlauf SRT3.DE](docs/charts/SRT3.DE.svg)
+
+**2. SHL.DE · Siemens Healthineers**
+
+![Kursverlauf SHL.DE](docs/charts/SHL.DE.svg)
 
 ## So liest du die Liste
 
@@ -68,13 +81,13 @@ Heute erfüllt keine Aktie alle Regeln. Das ist ein Ergebnis und kein Fehler: Ke
 
 **Deutschland (DAX + MDAX)** (89 geprüft)
 
-- Kurs über 50-Tage-Linie, diese über 200-Tage-Linie, 200-Tage-Linie steigt: 25
-- Nah am 52-Wochen-Hoch: 37
-- Genug Anstieg in 3 Monaten: 12
-- Letzter Monat nicht negativ: 25
-- Gleichmäßiger Anstieg: 35
+- Kurs über 50-Tage-Linie, diese über 200-Tage-Linie, 200-Tage-Linie steigt: 21
+- Nah am 52-Wochen-Hoch: 34
+- Genug Anstieg in 3 Monaten: 13
+- Letzter Monat nicht negativ: 29
+- Gleichmäßiger Anstieg: 37
 - Kein einzelner Kurssprung: 89
 - Genug Handelsumsatz: 88
 - Kurs bewegt sich noch (kein Stillstand, z. B. nach Übernahmeangebot): 88
 
-_Erstellt am 17. Dezember 2026 um 03:37 Uhr. Kursdaten: Yahoo Finance._
+_Erstellt am 18. Dezember 2026 um 02:37 Uhr. Kursdaten: Yahoo Finance._
