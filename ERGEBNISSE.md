@@ -1,30 +1,30 @@
-# Aktien-Screener: Kandidaten vom 22. Dezember 2026
+# Aktien-Screener: Kandidaten vom 23. Dezember 2026
 
 > Diese Liste zeigt Aktien, die festen Regeln entsprechen. Sie ist keine Kauf-Empfehlung und sagt nichts darüber, wie es weitergeht. Der Stop ist ein Rechenvorschlag aus der üblichen Tagesschwankung.
 
 ## USA (S&P 500 + Nasdaq 100)
 
-**Marktampel:** 🔴 Unter der 200-Tage-Linie – Long-Trades haben Gegenwind (Index -0,9 % zur 200-Tage-Linie, +5,9 % im letzten Monat)
+**Marktampel:** 🔴 Unter der 200-Tage-Linie – Long-Trades haben Gegenwind (Index -0,1 % zur 200-Tage-Linie, +2,0 % im letzten Monat)
 
-Kursstand: 22. Dezember 2026. Geprüft: 512 Aktien, alle Regeln erfüllt: 18.
+Kursstand: 23. Dezember 2026. Geprüft: 512 Aktien, alle Regeln erfüllt: 24.
 
 | # | Aktie | Kurs (USD) | 1 Monat | 3 Monate | unter 52W-Hoch | Gleichmäßigkeit | Stop (USD) | Stop-Abstand |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|
-| 1 | [MRNA](https://finance.yahoo.com/quote/MRNA) Moderna | 245,66 | +23,2 % | +34,6 % | 13,0 % | 0,62 | 195,73 | 20,3 % |
-| 2 | [CBOE](https://finance.yahoo.com/quote/CBOE) Cboe Global Markets | 368,13 | +3,2 % | +38,3 % | 5,9 % | 0,68 | 342,07 | 7,1 % |
-| 3 | [PG](https://finance.yahoo.com/quote/PG) Procter & Gamble | 173,06 | +3,1 % | +17,5 % | 2,9 % | 0,91 | 166,54 | 3,8 % |
-| 4 | [CDW](https://finance.yahoo.com/quote/CDW) CDW Corporation | 183,93 | +10,2 % | +25,3 % | 3,9 % | 0,70 | 165,54 | 10,0 % |
-| 5 | [REGN](https://finance.yahoo.com/quote/REGN) Regeneron Pharmaceuticals | 1.029,86 | +11,7 % | +28,2 % | 3,6 % | 0,63 | 966,73 | 6,1 % |
-| 6 | [DIS](https://finance.yahoo.com/quote/DIS) Walt Disney Company (The) | 130,73 | +9,6 % | +26,9 % | 2,0 % | 0,77 | 124,31 | 4,9 % |
-| 7 | [CRL](https://finance.yahoo.com/quote/CRL) Charles River Laboratories | 350,07 | +6,8 % | +22,8 % | 7,8 % | 0,65 | 316,92 | 9,5 % |
-| 8 | [TYL](https://finance.yahoo.com/quote/TYL) Tyler Technologies | 404,27 | +0,0 % | +22,1 % | 14,0 % | 0,60 | 373,73 | 7,6 % |
-| 9 | [EW](https://finance.yahoo.com/quote/EW) Edwards Lifesciences | 105,85 | +1,9 % | +19,2 % | 2,8 % | 0,65 | 100,51 | 5,0 % |
-| 10 | [V](https://finance.yahoo.com/quote/V) Visa Inc. | 432,70 | +7,6 % | +19,7 % | 2,0 % | 0,79 | 412,83 | 4,6 % |
-| 11 | [CME](https://finance.yahoo.com/quote/CME) CME Group | 313,81 | +2,9 % | +17,9 % | 2,9 % | 0,76 | 301,04 | 4,1 % |
-| 12 | [MSCI](https://finance.yahoo.com/quote/MSCI) MSCI | 637,00 | +2,0 % | +16,4 % | 6,2 % | 0,71 | 602,62 | 5,4 % |
-| 13 | [LH](https://finance.yahoo.com/quote/LH) Labcorp | 380,49 | +3,3 % | +22,4 % | 2,1 % | 0,63 | 362,31 | 4,8 % |
-| 14 | [MA](https://finance.yahoo.com/quote/MA) Mastercard | 658,99 | +5,2 % | +18,7 % | 3,4 % | 0,72 | 628,12 | 4,7 % |
-| 15 | [MSI](https://finance.yahoo.com/quote/MSI) Motorola Solutions | 560,19 | +7,6 % | +23,0 % | 2,3 % | 0,64 | 530,28 | 5,3 % |
+| 1 | [MRNA](https://finance.yahoo.com/quote/MRNA) Moderna | 249,31 | +27,9 % | +36,9 % | 11,7 % | 0,63 | 200,58 | 19,5 % |
+| 2 | [CBOE](https://finance.yahoo.com/quote/CBOE) Cboe Global Markets | 373,10 | +5,5 % | +39,8 % | 4,7 % | 0,70 | 348,28 | 6,7 % |
+| 3 | [PG](https://finance.yahoo.com/quote/PG) Procter & Gamble | 175,13 | +3,3 % | +21,0 % | 1,7 % | 0,92 | 168,77 | 3,6 % |
+| 4 | [REGN](https://finance.yahoo.com/quote/REGN) Regeneron Pharmaceuticals | 1.043,34 | +10,7 % | +31,2 % | 2,3 % | 0,66 | 983,22 | 5,8 % |
+| 5 | [MCK](https://finance.yahoo.com/quote/MCK) McKesson 🆕 | 1.086,48 | +3,7 % | +25,1 % | 3,0 % | 0,82 | 1.034,50 | 4,8 % |
+| 6 | [CDW](https://finance.yahoo.com/quote/CDW) CDW Corporation | 183,18 | +13,7 % | +25,8 % | 4,3 % | 0,71 | 164,59 | 10,1 % |
+| 7 | [DIS](https://finance.yahoo.com/quote/DIS) Walt Disney Company (The) | 134,94 | +13,1 % | +28,8 % | 0,4 % | 0,79 | 128,38 | 4,9 % |
+| 8 | [EW](https://finance.yahoo.com/quote/EW) Edwards Lifesciences | 105,77 | +0,7 % | +23,4 % | 2,9 % | 0,68 | 100,44 | 5,0 % |
+| 9 | [CRL](https://finance.yahoo.com/quote/CRL) Charles River Laboratories | 352,73 | +4,3 % | +19,8 % | 7,1 % | 0,65 | 322,77 | 8,5 % |
+| 10 | [V](https://finance.yahoo.com/quote/V) Visa Inc. | 440,76 | +7,7 % | +20,0 % | 0,2 % | 0,79 | 422,45 | 4,2 % |
+| 11 | [CAH](https://finance.yahoo.com/quote/CAH) Cardinal Health 🆕 | 278,11 | +2,3 % | +25,2 % | 2,9 % | 0,69 | 265,95 | 4,4 % |
+| 12 | [CME](https://finance.yahoo.com/quote/CME) CME Group | 319,65 | +5,4 % | +19,4 % | 1,1 % | 0,76 | 307,49 | 3,8 % |
+| 13 | [MSCI](https://finance.yahoo.com/quote/MSCI) MSCI | 643,56 | +2,5 % | +16,1 % | 5,2 % | 0,71 | 614,25 | 4,6 % |
+| 14 | [NDAQ](https://finance.yahoo.com/quote/NDAQ) Nasdaq, Inc. 🆕 | 114,24 | +8,8 % | +21,2 % | 3,1 % | 0,67 | 107,98 | 5,5 % |
+| 15 | [MSI](https://finance.yahoo.com/quote/MSI) Motorola Solutions | 564,58 | +6,8 % | +24,4 % | 1,5 % | 0,66 | 537,15 | 4,9 % |
 
 ### Kursverläufe (6 Monate)
 
@@ -40,49 +40,49 @@ Kursstand: 22. Dezember 2026. Geprüft: 512 Aktien, alle Regeln erfüllt: 18.
 
 ![Kursverlauf PG](docs/charts/PG.svg)
 
-**4. CDW · CDW Corporation**
-
-![Kursverlauf CDW](docs/charts/CDW.svg)
-
-**5. REGN · Regeneron Pharmaceuticals**
+**4. REGN · Regeneron Pharmaceuticals**
 
 ![Kursverlauf REGN](docs/charts/REGN.svg)
 
-**6. DIS · Walt Disney Company (The)**
+**5. MCK · McKesson**
+
+![Kursverlauf MCK](docs/charts/MCK.svg)
+
+**6. CDW · CDW Corporation**
+
+![Kursverlauf CDW](docs/charts/CDW.svg)
+
+**7. DIS · Walt Disney Company (The)**
 
 ![Kursverlauf DIS](docs/charts/DIS.svg)
 
-**7. CRL · Charles River Laboratories**
-
-![Kursverlauf CRL](docs/charts/CRL.svg)
-
-**8. TYL · Tyler Technologies**
-
-![Kursverlauf TYL](docs/charts/TYL.svg)
-
-**9. EW · Edwards Lifesciences**
+**8. EW · Edwards Lifesciences**
 
 ![Kursverlauf EW](docs/charts/EW.svg)
+
+**9. CRL · Charles River Laboratories**
+
+![Kursverlauf CRL](docs/charts/CRL.svg)
 
 **10. V · Visa Inc.**
 
 ![Kursverlauf V](docs/charts/V.svg)
 
-**11. CME · CME Group**
+**11. CAH · Cardinal Health**
+
+![Kursverlauf CAH](docs/charts/CAH.svg)
+
+**12. CME · CME Group**
 
 ![Kursverlauf CME](docs/charts/CME.svg)
 
-**12. MSCI · MSCI**
+**13. MSCI · MSCI**
 
 ![Kursverlauf MSCI](docs/charts/MSCI.svg)
 
-**13. LH · Labcorp**
+**14. NDAQ · Nasdaq, Inc.**
 
-![Kursverlauf LH](docs/charts/LH.svg)
-
-**14. MA · Mastercard**
-
-![Kursverlauf MA](docs/charts/MA.svg)
+![Kursverlauf NDAQ](docs/charts/NDAQ.svg)
 
 **15. MSI · Motorola Solutions**
 
@@ -90,22 +90,23 @@ Kursstand: 22. Dezember 2026. Geprüft: 512 Aktien, alle Regeln erfüllt: 18.
 
 ## Deutschland (DAX + MDAX)
 
-**Marktampel:** 🟢 Aufwärtstrend – Rückenwind für Long-Trades (Index +2,8 % zur 200-Tage-Linie, +4,0 % im letzten Monat)
+**Marktampel:** 🟢 Aufwärtstrend – Rückenwind für Long-Trades (Index +4,8 % zur 200-Tage-Linie, +5,1 % im letzten Monat)
 
-Kursstand: 21. Dezember 2026. Geprüft: 89 Aktien, alle Regeln erfüllt: 4.
+Kursstand: 22. Dezember 2026. Geprüft: 89 Aktien, alle Regeln erfüllt: 5.
 
 | # | Aktie | Kurs (EUR) | 1 Monat | 3 Monate | unter 52W-Hoch | Gleichmäßigkeit | Stop (EUR) | Stop-Abstand |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|
-| 1 | [SRT3.DE](https://finance.yahoo.com/quote/SRT3.DE) Sartorius 🆕 | 300,60 | +4,4 % | +18,8 % | 2,6 % | 0,83 | 283,33 | 5,7 % |
-| 2 | [EVD.DE](https://finance.yahoo.com/quote/EVD.DE) CTS Eventim | 74,75 | +20,7 % | +35,2 % | 5,0 % | 0,63 | 70,12 | 6,2 % |
-| 3 | [MUV2.DE](https://finance.yahoo.com/quote/MUV2.DE) Munich Re | 581,00 | +0,2 % | +15,6 % | 3,6 % | 0,77 | 555,21 | 4,4 % |
-| 4 | [SHL.DE](https://finance.yahoo.com/quote/SHL.DE) Siemens Healthineers | 45,00 | +4,7 % | +21,0 % | 2,5 % | 0,70 | 43,16 | 4,1 % |
+| 1 | [HEN3.DE](https://finance.yahoo.com/quote/HEN3.DE) Henkel 🆕 | 85,98 | +0,1 % | +16,0 % | 5,5 % | 0,77 | 83,25 | 3,2 % |
+| 2 | [EVD.DE](https://finance.yahoo.com/quote/EVD.DE) CTS Eventim | 75,00 | +19,8 % | +37,4 % | 4,7 % | 0,65 | 70,40 | 6,1 % |
+| 3 | [MUV2.DE](https://finance.yahoo.com/quote/MUV2.DE) Munich Re | 590,00 | +1,3 % | +15,1 % | 2,1 % | 0,78 | 564,64 | 4,3 % |
+| 4 | [SHL.DE](https://finance.yahoo.com/quote/SHL.DE) Siemens Healthineers | 45,28 | +5,0 % | +21,7 % | 1,9 % | 0,72 | 43,41 | 4,1 % |
+| 5 | [TLX.DE](https://finance.yahoo.com/quote/TLX.DE) Talanx 🆕 | 140,00 | +4,2 % | +15,7 % | 0,1 % | 0,72 | 134,04 | 4,3 % |
 
 ### Kursverläufe (6 Monate)
 
-**1. SRT3.DE · Sartorius**
+**1. HEN3.DE · Henkel**
 
-![Kursverlauf SRT3.DE](docs/charts/SRT3.DE.svg)
+![Kursverlauf HEN3.DE](docs/charts/HEN3.DE.svg)
 
 **2. EVD.DE · CTS Eventim**
 
@@ -119,6 +120,10 @@ Kursstand: 21. Dezember 2026. Geprüft: 89 Aktien, alle Regeln erfüllt: 4.
 
 ![Kursverlauf SHL.DE](docs/charts/SHL.DE.svg)
 
+**5. TLX.DE · Talanx**
+
+![Kursverlauf TLX.DE](docs/charts/TLX.DE.svg)
+
 ## So liest du die Liste
 
 - **Reihenfolge:** Trendstärke mal Gleichmäßigkeit. Oben stehen starke und zugleich ruhige Anstiege.
@@ -130,24 +135,24 @@ Kursstand: 21. Dezember 2026. Geprüft: 89 Aktien, alle Regeln erfüllt: 4.
 
 **USA (S&P 500 + Nasdaq 100)** (512 geprüft)
 
-- Kurs über 50-Tage-Linie, diese über 200-Tage-Linie, 200-Tage-Linie steigt: 119
-- Nah am 52-Wochen-Hoch: 246
-- Genug Anstieg in 3 Monaten: 78
-- Letzter Monat nicht negativ: 272
-- Gleichmäßiger Anstieg: 150
+- Kurs über 50-Tage-Linie, diese über 200-Tage-Linie, 200-Tage-Linie steigt: 133
+- Nah am 52-Wochen-Hoch: 261
+- Genug Anstieg in 3 Monaten: 106
+- Letzter Monat nicht negativ: 294
+- Gleichmäßiger Anstieg: 147
 - Kein einzelner Kurssprung: 483
 - Genug Handelsumsatz: 512
 - Kurs bewegt sich noch (kein Stillstand, z. B. nach Übernahmeangebot): 511
 
 **Deutschland (DAX + MDAX)** (89 geprüft)
 
-- Kurs über 50-Tage-Linie, diese über 200-Tage-Linie, 200-Tage-Linie steigt: 27
+- Kurs über 50-Tage-Linie, diese über 200-Tage-Linie, 200-Tage-Linie steigt: 28
 - Nah am 52-Wochen-Hoch: 42
-- Genug Anstieg in 3 Monaten: 12
-- Letzter Monat nicht negativ: 71
-- Gleichmäßiger Anstieg: 38
+- Genug Anstieg in 3 Monaten: 14
+- Letzter Monat nicht negativ: 64
+- Gleichmäßiger Anstieg: 37
 - Kein einzelner Kurssprung: 89
 - Genug Handelsumsatz: 88
 - Kurs bewegt sich noch (kein Stillstand, z. B. nach Übernahmeangebot): 88
 
-_Erstellt am 23. Dezember 2026 um 03:41 Uhr. Kursdaten: Yahoo Finance._
+_Erstellt am 24. Dezember 2026 um 03:50 Uhr. Kursdaten: Yahoo Finance._
