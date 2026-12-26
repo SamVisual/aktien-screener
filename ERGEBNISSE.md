@@ -22,7 +22,7 @@ Kursstand: 24. Dezember 2026. Geprüft: 512 Aktien, alle Regeln erfüllt: 27.
 | 10 | [V](https://finance.yahoo.com/quote/V) Visa Inc. | 447,41 | +7,3 % | +22,0 % | 0,0 % | 0,79 | 429,03 | 4,1 % |
 | 11 | [NDAQ](https://finance.yahoo.com/quote/NDAQ) Nasdaq, Inc. | 115,11 | +8,5 % | +23,4 % | 2,4 % | 0,68 | 109,18 | 5,2 % |
 | 12 | [MSI](https://finance.yahoo.com/quote/MSI) Motorola Solutions | 568,70 | +7,5 % | +24,8 % | 0,8 % | 0,67 | 541,84 | 4,7 % |
-| 13 | [TSN](https://finance.yahoo.com/quote/TSN) Tyson Foods 🆕 | 63,68 | +1,2 % | +26,1 % | 5,9 % | 0,65 | 60,41 | 5,1 % |
+| 13 | [TSN](https://finance.yahoo.com/quote/TSN) Tyson Foods | 63,68 | +1,2 % | +26,1 % | 5,9 % | 0,65 | 60,41 | 5,1 % |
 | 14 | [MSCI](https://finance.yahoo.com/quote/MSCI) MSCI | 654,05 | +3,2 % | +19,0 % | 3,7 % | 0,72 | 625,48 | 4,4 % |
 | 15 | [CME](https://finance.yahoo.com/quote/CME) CME Group | 321,96 | +4,5 % | +22,2 % | 0,4 % | 0,77 | 310,35 | 3,6 % |
 
@@ -92,12 +92,12 @@ Kursstand: 24. Dezember 2026. Geprüft: 512 Aktien, alle Regeln erfüllt: 27.
 
 **Marktampel:** 🟢 Aufwärtstrend – Rückenwind für Long-Trades (Index +4,8 % zur 200-Tage-Linie, +5,1 % im letzten Monat)
 
-Kursstand: 23. Dezember 2026. Geprüft: 89 Aktien, alle Regeln erfüllt: 6.
+Kursstand: 24. Dezember 2026. Geprüft: 89 Aktien, alle Regeln erfüllt: 6.
 
 | # | Aktie | Kurs (EUR) | 1 Monat | 3 Monate | unter 52W-Hoch | Gleichmäßigkeit | Stop (EUR) | Stop-Abstand |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|
-| 1 | [SRT3.DE](https://finance.yahoo.com/quote/SRT3.DE) Sartorius 🆕 | 303,50 | +3,7 % | +17,5 % | 1,7 % | 0,83 | 286,43 | 5,6 % |
-| 2 | [HNR1.DE](https://finance.yahoo.com/quote/HNR1.DE) Hannover Re 🆕 | 298,20 | +0,1 % | +15,7 % | 3,6 % | 0,82 | 286,74 | 3,8 % |
+| 1 | [SRT3.DE](https://finance.yahoo.com/quote/SRT3.DE) Sartorius | 303,50 | +3,7 % | +17,5 % | 1,7 % | 0,83 | 286,43 | 5,6 % |
+| 2 | [HNR1.DE](https://finance.yahoo.com/quote/HNR1.DE) Hannover Re | 298,20 | +0,1 % | +15,7 % | 3,6 % | 0,82 | 286,74 | 3,8 % |
 | 3 | [EVD.DE](https://finance.yahoo.com/quote/EVD.DE) CTS Eventim | 75,75 | +21,4 % | +37,9 % | 3,8 % | 0,66 | 71,17 | 6,0 % |
 | 4 | [MUV2.DE](https://finance.yahoo.com/quote/MUV2.DE) Munich Re | 595,80 | +1,5 % | +16,7 % | 1,2 % | 0,79 | 572,48 | 3,9 % |
 | 5 | [SHL.DE](https://finance.yahoo.com/quote/SHL.DE) Siemens Healthineers | 46,03 | +6,3 % | +21,8 % | 0,5 % | 0,74 | 44,13 | 4,1 % |
@@ -160,4 +160,4 @@ Kursstand: 23. Dezember 2026. Geprüft: 89 Aktien, alle Regeln erfüllt: 6.
 - Genug Handelsumsatz: 88
 - Kurs bewegt sich noch (kein Stillstand, z. B. nach Übernahmeangebot): 88
 
-_Erstellt am 25. Dezember 2026 um 03:41 Uhr. Kursdaten: Yahoo Finance._
+_Erstellt am 26. Dezember 2026 um 03:29 Uhr. Kursdaten: Yahoo Finance._

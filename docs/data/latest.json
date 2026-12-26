@@ -1,9 +1,9 @@
 {
- "erstellt": "2026-12-25T02:41:48+00:00",
- "erstellt_text": "25. Dezember 2026 um 03:41 Uhr",
+ "erstellt": "2026-12-26T02:29:23+00:00",
+ "erstellt_text": "26. Dezember 2026 um 03:29 Uhr",
  "datum": "2026-12-24",
  "datum_text": "24. Dezember 2026",
- "eurusd": 1.0702,
+ "eurusd": 1.0675,
  "einstellungen": {
   "filter": {
    "min_anstieg_3_monate": 15,
@@ -341,7 +341,7 @@
      "abstand_hoch": 2.383,
      "ueber_sma50": 7.3378,
      "r2": 0.6825,
-     "steigung_jahr": 88.1349,
+     "steigung_jahr": 88.1348,
      "score": 60.1507,
      "max_tagessprung": 7.4698,
      "atr_pct": 2.0614,
@@ -406,7 +406,7 @@
      "umsatz_mio": 237.1268,
      "datum": "2026-12-24",
      "rang": 13,
-     "neu": true,
+     "neu": false,
      "chart": "charts/TSN.svg",
      "tv": "TSN"
     },
@@ -472,8 +472,8 @@
    "schluessel": "deutschland",
    "name": "Deutschland (DAX + MDAX)",
    "waehrung": "EUR",
-   "datum": "2026-12-23",
-   "datum_text": "23. Dezember 2026",
+   "datum": "2026-12-24",
+   "datum_text": "24. Dezember 2026",
    "ampel": {
     "farbe": "gruen",
     "text": "Aufwärtstrend – Rückenwind für Long-Trades",
@@ -518,7 +518,7 @@
      "umsatz_mio": 18.7973,
      "datum": "2026-12-23",
      "rang": 1,
-     "neu": true,
+     "neu": false,
      "chart": "charts/SRT3.DE.svg",
      "tv": "TRADEGATE:SRT3"
     },
@@ -546,7 +546,7 @@
      "umsatz_mio": 41.7302,
      "datum": "2026-12-23",
      "rang": 2,
-     "neu": true,
+     "neu": false,
      "chart": "charts/HNR1.DE.svg",
      "tv": "TRADEGATE:HNR1"
     },
