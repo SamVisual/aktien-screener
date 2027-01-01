@@ -1,30 +1,30 @@
-# Aktien-Screener: Kandidaten vom 30. Dezember 2026
+# Aktien-Screener: Kandidaten vom 31. Dezember 2026
 
 > Diese Liste zeigt Aktien, die festen Regeln entsprechen. Sie ist keine Kauf-Empfehlung und sagt nichts darüber, wie es weitergeht. Der Stop ist ein Rechenvorschlag aus der üblichen Tagesschwankung.
 
 ## USA (S&P 500 + Nasdaq 100)
 
-**Marktampel:** 🔴 Unter der 200-Tage-Linie – Long-Trades haben Gegenwind (Index -1,0 % zur 200-Tage-Linie, -0,2 % im letzten Monat)
+**Marktampel:** 🔴 Unter der 200-Tage-Linie – Long-Trades haben Gegenwind (Index -1,9 % zur 200-Tage-Linie, -1,9 % im letzten Monat)
 
-Kursstand: 30. Dezember 2026. Geprüft: 512 Aktien, alle Regeln erfüllt: 30.
+Kursstand: 31. Dezember 2026. Geprüft: 512 Aktien, alle Regeln erfüllt: 35.
 
 | # | Aktie | Kurs (USD) | 1 Monat | 3 Monate | unter 52W-Hoch | Gleichmäßigkeit | Stop (USD) | Stop-Abstand |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|
-| 1 | [MRNA](https://finance.yahoo.com/quote/MRNA) Moderna | 259,88 | +6,6 % | +35,0 % | 8,0 % | 0,72 | 212,42 | 18,3 % |
-| 2 | [CBOE](https://finance.yahoo.com/quote/CBOE) Cboe Global Markets | 382,36 | +6,6 % | +39,2 % | 2,3 % | 0,73 | 360,33 | 5,8 % |
-| 3 | [REGN](https://finance.yahoo.com/quote/REGN) Regeneron Pharmaceuticals | 1.038,25 | +7,1 % | +37,1 % | 2,8 % | 0,73 | 985,37 | 5,1 % |
-| 4 | [CCL](https://finance.yahoo.com/quote/CCL) Carnival Corporation | 30,23 | +5,6 % | +23,8 % | 9,3 % | 0,72 | 27,85 | 7,9 % |
-| 5 | [DIS](https://finance.yahoo.com/quote/DIS) Walt Disney Company (The) | 134,86 | +5,7 % | +29,6 % | 1,3 % | 0,83 | 128,77 | 4,5 % |
-| 6 | [CDW](https://finance.yahoo.com/quote/CDW) CDW Corporation | 189,61 | +11,5 % | +48,6 % | 0,9 % | 0,72 | 174,68 | 7,9 % |
-| 7 | [PG](https://finance.yahoo.com/quote/PG) Procter & Gamble | 173,85 | +0,5 % | +20,5 % | 2,5 % | 0,92 | 167,99 | 3,4 % |
-| 8 | [MCK](https://finance.yahoo.com/quote/MCK) McKesson | 1.105,25 | +2,7 % | +29,6 % | 1,4 % | 0,82 | 1.058,31 | 4,2 % |
-| 9 | [TSN](https://finance.yahoo.com/quote/TSN) Tyson Foods | 63,76 | +2,4 % | +27,2 % | 5,8 % | 0,75 | 60,74 | 4,7 % |
-| 10 | [CRL](https://finance.yahoo.com/quote/CRL) Charles River Laboratories | 360,53 | +4,0 % | +22,2 % | 5,0 % | 0,68 | 335,76 | 6,9 % |
-| 11 | [MSI](https://finance.yahoo.com/quote/MSI) Motorola Solutions | 573,65 | +5,2 % | +28,9 % | 0,5 % | 0,73 | 550,22 | 4,1 % |
-| 12 | [DLTR](https://finance.yahoo.com/quote/DLTR) Dollar Tree 🆕 | 149,38 | +1,4 % | +31,0 % | 4,8 % | 0,61 | 137,55 | 7,9 % |
-| 13 | [NDAQ](https://finance.yahoo.com/quote/NDAQ) Nasdaq, Inc. | 115,62 | +6,0 % | +26,0 % | 2,0 % | 0,73 | 110,90 | 4,1 % |
-| 14 | [LH](https://finance.yahoo.com/quote/LH) Labcorp | 381,76 | +3,1 % | +24,1 % | 1,8 % | 0,71 | 367,17 | 3,8 % |
-| 15 | [V](https://finance.yahoo.com/quote/V) Visa Inc. | 443,11 | +3,3 % | +23,5 % | 1,2 % | 0,80 | 426,19 | 3,8 % |
+| 1 | [MRNA](https://finance.yahoo.com/quote/MRNA) Moderna | 255,01 | +6,9 % | +35,0 % | 9,7 % | 0,72 | 207,97 | 18,4 % |
+| 2 | [CBOE](https://finance.yahoo.com/quote/CBOE) Cboe Global Markets | 384,87 | +5,8 % | +39,2 % | 1,7 % | 0,75 | 364,05 | 5,4 % |
+| 3 | [REGN](https://finance.yahoo.com/quote/REGN) Regeneron Pharmaceuticals | 1.026,73 | +5,0 % | +39,9 % | 3,9 % | 0,75 | 974,21 | 5,1 % |
+| 4 | [DIS](https://finance.yahoo.com/quote/DIS) Walt Disney Company (The) | 133,12 | +2,4 % | +32,4 % | 2,6 % | 0,85 | 126,77 | 4,8 % |
+| 5 | [CDW](https://finance.yahoo.com/quote/CDW) CDW Corporation | 186,96 | +8,2 % | +38,2 % | 2,3 % | 0,72 | 173,38 | 7,3 % |
+| 6 | [PG](https://finance.yahoo.com/quote/PG) Procter & Gamble | 172,63 | +0,4 % | +20,7 % | 3,1 % | 0,91 | 166,99 | 3,3 % |
+| 7 | [MCK](https://finance.yahoo.com/quote/MCK) McKesson | 1.093,00 | +4,6 % | +21,7 % | 2,5 % | 0,81 | 1.046,42 | 4,3 % |
+| 8 | [TSN](https://finance.yahoo.com/quote/TSN) Tyson Foods | 64,20 | +4,1 % | +28,3 % | 5,2 % | 0,78 | 61,29 | 4,5 % |
+| 9 | [DLTR](https://finance.yahoo.com/quote/DLTR) Dollar Tree | 147,44 | +3,4 % | +28,8 % | 6,1 % | 0,65 | 135,76 | 7,9 % |
+| 10 | [MSI](https://finance.yahoo.com/quote/MSI) Motorola Solutions | 565,59 | +3,8 % | +26,5 % | 1,9 % | 0,75 | 542,29 | 4,1 % |
+| 11 | [CRL](https://finance.yahoo.com/quote/CRL) Charles River Laboratories | 358,59 | +4,0 % | +25,0 % | 5,5 % | 0,69 | 335,53 | 6,4 % |
+| 12 | [NDAQ](https://finance.yahoo.com/quote/NDAQ) Nasdaq, Inc. | 114,59 | +3,3 % | +25,4 % | 2,8 % | 0,75 | 110,27 | 3,8 % |
+| 13 | [LH](https://finance.yahoo.com/quote/LH) Labcorp | 381,20 | +2,5 % | +25,4 % | 2,0 % | 0,73 | 367,95 | 3,5 % |
+| 14 | [V](https://finance.yahoo.com/quote/V) Visa Inc. | 434,24 | +2,2 % | +20,9 % | 3,2 % | 0,81 | 417,62 | 3,8 % |
+| 15 | [CAH](https://finance.yahoo.com/quote/CAH) Cardinal Health 🆕 | 280,96 | +5,9 % | +22,1 % | 1,9 % | 0,71 | 270,29 | 3,8 % |
 
 ### Kursverläufe (6 Monate)
 
@@ -40,68 +40,68 @@ Kursstand: 30. Dezember 2026. Geprüft: 512 Aktien, alle Regeln erfüllt: 30.
 
 ![Kursverlauf REGN](docs/charts/REGN.svg)
 
-**4. CCL · Carnival Corporation**
-
-![Kursverlauf CCL](docs/charts/CCL.svg)
-
-**5. DIS · Walt Disney Company (The)**
+**4. DIS · Walt Disney Company (The)**
 
 ![Kursverlauf DIS](docs/charts/DIS.svg)
 
-**6. CDW · CDW Corporation**
+**5. CDW · CDW Corporation**
 
 ![Kursverlauf CDW](docs/charts/CDW.svg)
 
-**7. PG · Procter & Gamble**
+**6. PG · Procter & Gamble**
 
 ![Kursverlauf PG](docs/charts/PG.svg)
 
-**8. MCK · McKesson**
+**7. MCK · McKesson**
 
 ![Kursverlauf MCK](docs/charts/MCK.svg)
 
-**9. TSN · Tyson Foods**
+**8. TSN · Tyson Foods**
 
 ![Kursverlauf TSN](docs/charts/TSN.svg)
 
-**10. CRL · Charles River Laboratories**
-
-![Kursverlauf CRL](docs/charts/CRL.svg)
-
-**11. MSI · Motorola Solutions**
-
-![Kursverlauf MSI](docs/charts/MSI.svg)
-
-**12. DLTR · Dollar Tree**
+**9. DLTR · Dollar Tree**
 
 ![Kursverlauf DLTR](docs/charts/DLTR.svg)
 
-**13. NDAQ · Nasdaq, Inc.**
+**10. MSI · Motorola Solutions**
+
+![Kursverlauf MSI](docs/charts/MSI.svg)
+
+**11. CRL · Charles River Laboratories**
+
+![Kursverlauf CRL](docs/charts/CRL.svg)
+
+**12. NDAQ · Nasdaq, Inc.**
 
 ![Kursverlauf NDAQ](docs/charts/NDAQ.svg)
 
-**14. LH · Labcorp**
+**13. LH · Labcorp**
 
 ![Kursverlauf LH](docs/charts/LH.svg)
 
-**15. V · Visa Inc.**
+**14. V · Visa Inc.**
 
 ![Kursverlauf V](docs/charts/V.svg)
+
+**15. CAH · Cardinal Health**
+
+![Kursverlauf CAH](docs/charts/CAH.svg)
 
 ## Deutschland (DAX + MDAX)
 
 **Marktampel:** 🟢 Aufwärtstrend – Rückenwind für Long-Trades (Index +5,7 % zur 200-Tage-Linie, +4,5 % im letzten Monat)
 
-Kursstand: 29. Dezember 2026. Geprüft: 89 Aktien, alle Regeln erfüllt: 6.
+Kursstand: 30. Dezember 2026. Geprüft: 89 Aktien, alle Regeln erfüllt: 6.
 
 | # | Aktie | Kurs (EUR) | 1 Monat | 3 Monate | unter 52W-Hoch | Gleichmäßigkeit | Stop (EUR) | Stop-Abstand |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|
-| 1 | [SRT3.DE](https://finance.yahoo.com/quote/SRT3.DE) Sartorius | 303,80 | +5,9 % | +16,8 % | 1,6 % | 0,83 | 287,64 | 5,3 % |
-| 2 | [EVD.DE](https://finance.yahoo.com/quote/EVD.DE) CTS Eventim | 76,95 | +19,2 % | +36,3 % | 2,3 % | 0,69 | 72,54 | 5,7 % |
-| 3 | [HNR1.DE](https://finance.yahoo.com/quote/HNR1.DE) Hannover Re | 300,80 | +1,1 % | +17,4 % | 2,7 % | 0,82 | 291,09 | 3,2 % |
-| 4 | [SHL.DE](https://finance.yahoo.com/quote/SHL.DE) Siemens Healthineers | 46,08 | +5,9 % | +19,2 % | 0,7 % | 0,77 | 44,40 | 3,6 % |
-| 5 | [MUV2.DE](https://finance.yahoo.com/quote/MUV2.DE) Munich Re | 598,40 | +1,6 % | +17,9 % | 0,7 % | 0,80 | 579,33 | 3,2 % |
-| 6 | [TLX.DE](https://finance.yahoo.com/quote/TLX.DE) Talanx | 142,20 | +5,6 % | +18,8 % | 0,4 % | 0,73 | 137,38 | 3,4 % |
+| 1 | [SRT3.DE](https://finance.yahoo.com/quote/SRT3.DE) Sartorius | 304,30 | +5,7 % | +17,3 % | 1,4 % | 0,83 | 288,48 | 5,2 % |
+| 2 | [EVD.DE](https://finance.yahoo.com/quote/EVD.DE) CTS Eventim | 76,30 | +18,8 % | +44,1 % | 3,1 % | 0,72 | 71,92 | 5,7 % |
+| 3 | [HNR1.DE](https://finance.yahoo.com/quote/HNR1.DE) Hannover Re | 300,80 | +1,9 % | +19,2 % | 2,7 % | 0,82 | 291,41 | 3,1 % |
+| 4 | [SHL.DE](https://finance.yahoo.com/quote/SHL.DE) Siemens Healthineers | 46,31 | +6,4 % | +22,0 % | 0,3 % | 0,79 | 44,69 | 3,5 % |
+| 5 | [MUV2.DE](https://finance.yahoo.com/quote/MUV2.DE) Munich Re | 600,00 | +2,5 % | +19,4 % | 0,7 % | 0,81 | 581,54 | 3,1 % |
+| 6 | [TLX.DE](https://finance.yahoo.com/quote/TLX.DE) Talanx | 142,80 | +5,6 % | +21,5 % | 0,1 % | 0,74 | 138,10 | 3,3 % |
 
 ### Kursverläufe (6 Monate)
 
@@ -140,24 +140,24 @@ Kursstand: 29. Dezember 2026. Geprüft: 89 Aktien, alle Regeln erfüllt: 6.
 
 **USA (S&P 500 + Nasdaq 100)** (512 geprüft)
 
-- Kurs über 50-Tage-Linie, diese über 200-Tage-Linie, 200-Tage-Linie steigt: 129
-- Nah am 52-Wochen-Hoch: 256
-- Genug Anstieg in 3 Monaten: 125
-- Letzter Monat nicht negativ: 215
-- Gleichmäßiger Anstieg: 154
-- Kein einzelner Kurssprung: 483
+- Kurs über 50-Tage-Linie, diese über 200-Tage-Linie, 200-Tage-Linie steigt: 113
+- Nah am 52-Wochen-Hoch: 249
+- Genug Anstieg in 3 Monaten: 107
+- Letzter Monat nicht negativ: 182
+- Gleichmäßiger Anstieg: 157
+- Kein einzelner Kurssprung: 484
 - Genug Handelsumsatz: 512
 - Kurs bewegt sich noch (kein Stillstand, z. B. nach Übernahmeangebot): 511
 
 **Deutschland (DAX + MDAX)** (89 geprüft)
 
-- Kurs über 50-Tage-Linie, diese über 200-Tage-Linie, 200-Tage-Linie steigt: 34
-- Nah am 52-Wochen-Hoch: 44
-- Genug Anstieg in 3 Monaten: 18
-- Letzter Monat nicht negativ: 75
-- Gleichmäßiger Anstieg: 36
+- Kurs über 50-Tage-Linie, diese über 200-Tage-Linie, 200-Tage-Linie steigt: 32
+- Nah am 52-Wochen-Hoch: 43
+- Genug Anstieg in 3 Monaten: 23
+- Letzter Monat nicht negativ: 73
+- Gleichmäßiger Anstieg: 33
 - Kein einzelner Kurssprung: 89
 - Genug Handelsumsatz: 88
 - Kurs bewegt sich noch (kein Stillstand, z. B. nach Übernahmeangebot): 88
 
-_Erstellt am 31. Dezember 2026 um 03:53 Uhr. Kursdaten: Yahoo Finance._
+_Erstellt am 1. Januar 2027 um 03:59 Uhr. Kursdaten: Yahoo Finance._
