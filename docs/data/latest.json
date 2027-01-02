@@ -1,6 +1,6 @@
 {
- "erstellt": "2027-01-01T02:59:13+00:00",
- "erstellt_text": "1. Januar 2027 um 03:59 Uhr",
+ "erstellt": "2027-01-02T02:48:18+00:00",
+ "erstellt_text": "2. Januar 2027 um 03:48 Uhr",
  "datum": "2026-12-31",
  "datum_text": "31. Dezember 2026",
  "eurusd": 1.0597,
@@ -462,7 +462,7 @@
      "umsatz_mio": 471.4076,
      "datum": "2026-12-31",
      "rang": 15,
-     "neu": true,
+     "neu": false,
      "chart": "charts/CAH.svg",
      "tv": "CAH"
     }
@@ -472,8 +472,8 @@
    "schluessel": "deutschland",
    "name": "Deutschland (DAX + MDAX)",
    "waehrung": "EUR",
-   "datum": "2026-12-30",
-   "datum_text": "30. Dezember 2026",
+   "datum": "2026-12-31",
+   "datum_text": "31. Dezember 2026",
    "ampel": {
     "farbe": "gruen",
     "text": "Aufwärtstrend – Rückenwind für Long-Trades",

@@ -24,7 +24,7 @@ Kursstand: 31. Dezember 2026. Geprüft: 512 Aktien, alle Regeln erfüllt: 35.
 | 12 | [NDAQ](https://finance.yahoo.com/quote/NDAQ) Nasdaq, Inc. | 114,59 | +3,3 % | +25,4 % | 2,8 % | 0,75 | 110,27 | 3,8 % |
 | 13 | [LH](https://finance.yahoo.com/quote/LH) Labcorp | 381,20 | +2,5 % | +25,4 % | 2,0 % | 0,73 | 367,95 | 3,5 % |
 | 14 | [V](https://finance.yahoo.com/quote/V) Visa Inc. | 434,24 | +2,2 % | +20,9 % | 3,2 % | 0,81 | 417,62 | 3,8 % |
-| 15 | [CAH](https://finance.yahoo.com/quote/CAH) Cardinal Health 🆕 | 280,96 | +5,9 % | +22,1 % | 1,9 % | 0,71 | 270,29 | 3,8 % |
+| 15 | [CAH](https://finance.yahoo.com/quote/CAH) Cardinal Health | 280,96 | +5,9 % | +22,1 % | 1,9 % | 0,71 | 270,29 | 3,8 % |
 
 ### Kursverläufe (6 Monate)
 
@@ -92,7 +92,7 @@ Kursstand: 31. Dezember 2026. Geprüft: 512 Aktien, alle Regeln erfüllt: 35.
 
 **Marktampel:** 🟢 Aufwärtstrend – Rückenwind für Long-Trades (Index +5,7 % zur 200-Tage-Linie, +4,5 % im letzten Monat)
 
-Kursstand: 30. Dezember 2026. Geprüft: 89 Aktien, alle Regeln erfüllt: 6.
+Kursstand: 31. Dezember 2026. Geprüft: 89 Aktien, alle Regeln erfüllt: 6.
 
 | # | Aktie | Kurs (EUR) | 1 Monat | 3 Monate | unter 52W-Hoch | Gleichmäßigkeit | Stop (EUR) | Stop-Abstand |
 |--:|:--|--:|--:|--:|--:|--:|--:|--:|
@@ -160,4 +160,4 @@ Kursstand: 30. Dezember 2026. Geprüft: 89 Aktien, alle Regeln erfüllt: 6.
 - Genug Handelsumsatz: 88
 - Kurs bewegt sich noch (kein Stillstand, z. B. nach Übernahmeangebot): 88
 
-_Erstellt am 1. Januar 2027 um 03:59 Uhr. Kursdaten: Yahoo Finance._
+_Erstellt am 2. Januar 2027 um 03:48 Uhr. Kursdaten: Yahoo Finance._
